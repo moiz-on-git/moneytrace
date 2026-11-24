@@ -1,144 +1,180 @@
 {
- "generated_at": "2026-11-21T09:17:37+00:00",
- "session_date": "2026-11-20",
+ "generated_at": "2026-11-24T12:04:22+00:00",
+ "session_date": "2026-11-23",
  "brief": {
   "regime": "risk-off",
-  "headline": "NVDA -14%, 25% of session's move; semis crushed on 7-day outflow streak",
+  "headline": "Largest estimated inflow: NVDA (NVIDIA) at +$71.67B on 2.6x volume, +31.48%.",
   "tldr": [
-   "SPY -3.6% on 3x normal volume; only 7.9% of names advanced.",
-   "NVDA -14.0% with -$74.4B flow, bottom 0% of its past year.",
-   "Semis (SMH) -10.6% on 1.9x volume, leading the broad selloff.",
-   "VIX surged 26% to 35.89, last year."
+   "Largest estimated inflow: NVDA (NVIDIA) at +$71.67B on 2.6x volume, +31.48%.",
+   "Largest estimated outflow: XOM (Exxon Mobil) at -$1.44B, -1.93%.",
+   "Breadth 91.0% advancing across 89 equity instruments; 9.0% above their 20-day average.",
+   "Risk appetite reads risk-off at 31.4/100."
   ],
   "where_money_moved": [
    {
+    "direction": "in",
+    "theme": "NVDA",
+    "evidence": "+$71.67B estimated net flow, +31.48%, 2.6x relative volume.",
+    "vehicles": [
+     "NVDA"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "SPY",
+    "evidence": "+$38.60B estimated net flow, +4.71%, 1.7x relative volume.",
+    "vehicles": [
+     "SPY"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "QQQ",
+    "evidence": "+$32.23B estimated net flow, +7.00%, 1.8x relative volume.",
+    "vehicles": [
+     "QQQ"
+    ]
+   },
+   {
     "direction": "out",
-    "theme": "AI compute & semiconductors",
-    "evidence": "Massive outflow of -$174.7B across the stack; NVDA alone -$74.4B.",
+    "theme": "XOM",
+    "evidence": "-$1.44B estimated net flow, -1.93%, 1.0x relative volume.",
     "vehicles": [
-     "NVDA",
-     "AMD",
-     "MU",
-     "AVGO",
-     "TSM",
-     "SMH"
+     "XOM"
     ]
    },
    {
-    "direction": "in",
-    "theme": "Consumer staples & defensive stocks",
-    "evidence": "WMT +1.5% with +$775M inflow and 2.1x volume; XLP +0.67% with +$91M.",
+    "direction": "out",
+    "theme": "XLE",
+    "evidence": "-$759.08M estimated net flow, -1.06%, 1.1x relative volume.",
     "vehicles": [
-     "WMT",
-     "COST",
-     "XLP"
+     "XLE"
     ]
    },
    {
-    "direction": "in",
-    "theme": "Long-dated Treasuries & high-grade credit",
-    "evidence": "TLT +1.4% on 1.9x volume; LQD reversed to +$2.6B inflow after prior outflow.",
+    "direction": "out",
+    "theme": "CVX",
+    "evidence": "-$582.98M estimated net flow, -1.06%, 1.0x relative volume.",
     "vehicles": [
-     "TLT",
-     "LQD",
-     "IEF"
+     "CVX"
     ]
    }
   ],
   "who_is_driving": [
    {
     "name": "NVDA",
-    "why": "Drove 25.3% of the session's dollar-weighted move. 14.0% with $74.4B outflow, bottom 0% of its year."
+    "why": "56.8% of today's dollar-weighted movement (up), +31.48% on +$71.67B estimated flow."
    },
    {
     "name": "MU",
-    "why": "Second largest share at 11.2%. 13.9% with $31.2B outflow, bottom 0.4% of its year."
+    "why": "9.4% of today's dollar-weighted movement (up), +19.04% on +$26.67B estimated flow."
    },
    {
-    "name": "AMD",
-    "why": "Contributed 9.1% of the move. 13.2% with $26.7B outflow, also bottom 0.8% of its year."
+    "name": "QQQ",
+    "why": "5.4% of today's dollar-weighted movement (up), +7.00% on +$32.23B estimated flow."
+   },
+   {
+    "name": "SPY",
+    "why": "4.2% of today's dollar-weighted movement (up), +4.71% on +$38.60B estimated flow."
+   },
+   {
+    "name": "TSLA",
+    "why": "2.9% of today's dollar-weighted movement (up), +11.46% on +$11.18B estimated flow."
    }
   ],
   "key_tech": [
    {
     "tech": "AI compute & semis",
-    "signal": "Brutal selloff: -$174.7B in outflows, all names in negative territory, NVDA -14%.",
+    "signal": "+14.36% today, -1.95% over 5 sessions, +$114.19B estimated flow.",
     "tickers": [
      "SMH",
      "NVDA",
-     "AMD",
-     "MU"
+     "AVGO",
+     "TSM"
     ]
    },
    {
-    "tech": "Quantum computing",
-    "signal": "ETF QTUM -6.9%, laggard RGTI -11.2%; speculative tech crushed with no buyers.",
+    "tech": "Consumer",
+    "signal": "+1.43% today, -0.90% over 5 sessions, +$5.25B estimated flow.",
     "tickers": [
-     "QTUM",
-     "RGTI"
-    ]
-   },
-   {
-    "tech": "Crypto rails",
-    "signal": "Bitcoin -1.6% on 2.6x volume, but ETH bucked trend +0.9% with $3.2B inflow reversal.",
-    "tickers": [
-     "COIN",
-     "MARA",
-     "ETH-USD"
+     "XRT",
+     "AMZN",
+     "WMT",
+     "COST"
     ]
    },
    {
     "tech": "Software & cloud",
-    "signal": "Outflow -$20.4B led by ORCL -8.5%, CRM -1.5% relatively resilient; broader weakness.",
+    "signal": "+4.97% today, -6.40% over 5 sessions, +$2.82B estimated flow.",
     "tickers": [
+     "IGV",
      "SKYY",
-     "CRM",
+     "MSFT",
      "ORCL"
+    ]
+   },
+   {
+    "tech": "Biotech",
+    "signal": "+3.14% today, -1.90% over 5 sessions, +$1.92B estimated flow.",
+    "tickers": [
+     "XBI",
+     "LLY"
+    ]
+   },
+   {
+    "tech": "AI power & grid",
+    "signal": "+5.70% today, -7.92% over 5 sessions, +$955.63M estimated flow.",
+    "tickers": [
+     "GRID",
+     "NLR",
+     "URA",
+     "VST"
     ]
    }
   ],
   "stocks": [
    {
     "ticker": "NVDA",
-    "note": "14.0%, 7th straight outflow day, cum -$152.7B; largest single-stock drag on the session."
+    "note": "+31.48% on 2.6x volume, +$71.67B flow."
    },
    {
-    "ticker": "WMT",
-    "note": "The lone bright spot: +1.5% with +$775M inflow, reversal from prior outflow, 84th percentile move."
+    "ticker": "MU",
+    "note": "+19.04% on 1.5x volume, +$26.67B flow."
    },
    {
-    "ticker": "UNH",
-    "note": "+2.8% on 2.4x volume, 94th percentile of its year; health care relative strength amid panic."
+    "ticker": "EWT",
+    "note": "+17.98% on 2.5x volume, +$80.63M flow."
+   },
+   {
+    "ticker": "ARM",
+    "note": "+16.08% on 1.3x volume, +$629.06M flow."
+   },
+   {
+    "ticker": "SMH",
+    "note": "+15.03% on 1.6x volume, +$4.67B flow."
    }
   ],
   "risks": [
-   "VIX at 35.89,; if it stays elevated, risk-off feeding frenzy could continue.",
-   "SPY on 7-day outflow streak with -$214.9B cumulative; momentum remains firmly negative."
+   "Only 9.0% of the equity universe sits above its 20-day average; the tape is narrow.",
+   "Risk appetite is in the bottom two quintiles; rallies are more likely to be sold."
   ],
   "watch_tomorrow": [
-   "Whether semis bounce or follow through lower after the 7-day streak.",
-   "Credit markets: TLT and LQD inflows today suggest flight to quality; check if high-yield HYG spreads blow out."
+   "Whether today's top inflow vehicles hold their relative volume.",
+   "Follow-through in the weakest sector (see rotation table)."
   ],
-  "confidence": 0.9,
-  "generated_by": "openrouter"
+  "confidence": null,
+  "generated_by": "fallback-templates"
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-11-21T09:17:38+00:00",
-  "usage": {
-   "prompt_tokens": 7723,
-   "completion_tokens": 1447,
-   "total_tokens": 9170,
-   "cost": 0.00015458352
-  },
-  "model_returned": "deepseek/deepseek-v4-flash",
-  "finish_reason": "stop"
+  "started": "2026-11-24T12:04:22+00:00",
+  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 2619. To increase, visit https://openrouter.ai/workspaces/default/keys/7839c18061db1e7347d06669854f1b650bf5cc99657a550275946d3df47cc916 and adjust the key's total limit\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remed"
  },
  "session": {
-  "session_date": "2026-11-20",
+  "session_date": "2026-11-23",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-11-21 04:17",
+  "market_now": "2026-11-24 07:04",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
