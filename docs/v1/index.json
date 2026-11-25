@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-11-24T12:04:22+00:00",
- "latest": "2026-11-23",
+ "updated_at": "2026-11-25T10:55:57+00:00",
+ "latest": "2026-11-24",
  "sessions": [
+  {
+   "date": "2026-11-24",
+   "headline": "Largest estimated inflow: AAPL (Apple) at +$8.71B on 1.0x volume, +1.43%.",
+   "regime": "risk-off",
+   "regime_score": 34.1,
+   "spy": -0.004859,
+   "pct_up": 40.4
+  },
   {
    "date": "2026-11-23",
    "headline": "Largest estimated inflow: NVDA (NVIDIA) at +$71.67B on 2.6x volume, +31.48%.",
