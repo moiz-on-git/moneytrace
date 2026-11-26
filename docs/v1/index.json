@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-11-25T10:55:57+00:00",
- "latest": "2026-11-24",
+ "updated_at": "2026-11-26T10:31:31+00:00",
+ "latest": "2026-11-25",
  "sessions": [
+  {
+   "date": "2026-11-25",
+   "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.42B on 1.2x volume, +3.40%.",
+   "regime": "risk-off",
+   "regime_score": 39.0,
+   "spy": -0.002894,
+   "pct_up": 50.6
+  },
   {
    "date": "2026-11-24",
    "headline": "Largest estimated inflow: AAPL (Apple) at +$8.71B on 1.0x volume, +1.43%.",
