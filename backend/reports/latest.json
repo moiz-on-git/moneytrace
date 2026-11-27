@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-26T10:31:31+00:00",
+ "generated_at": "2026-11-27T10:35:43+00:00",
  "session_date": "2026-11-25",
  "brief": {
-  "regime": "risk-off",
-  "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.42B on 1.2x volume, +3.40%.",
+  "regime": "mixed",
+  "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",
   "tldr": [
-   "Largest estimated inflow: META (Meta Platforms) at +$9.42B on 1.2x volume, +3.40%.",
-   "Largest estimated outflow: NVDA (NVIDIA) at -$2.33B, -3.91%.",
+   "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",
+   "Largest estimated outflow: NVDA (NVIDIA) at -$2.35B, -3.91%.",
    "Breadth 50.6% advancing across 89 equity instruments; 12.4% above their 20-day average.",
-   "Risk appetite reads risk-off at 39.0/100."
+   "Risk appetite reads mixed at 41.4/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
     "theme": "META",
-    "evidence": "+$9.42B estimated net flow, +3.40%, 1.2x relative volume.",
+    "evidence": "+$9.45B estimated net flow, +3.40%, 1.2x relative volume.",
     "vehicles": [
      "META"
     ]
@@ -38,7 +38,7 @@
    {
     "direction": "out",
     "theme": "NVDA",
-    "evidence": "-$2.33B estimated net flow, -3.91%, 1.0x relative volume.",
+    "evidence": "-$2.35B estimated net flow, -3.91%, 1.0x relative volume.",
     "vehicles": [
      "NVDA"
     ]
@@ -63,11 +63,11 @@
   "who_is_driving": [
    {
     "name": "NVDA",
-    "why": "28.8% of today's dollar-weighted movement (down), -3.91% on -$2.33B estimated flow."
+    "why": "28.9% of today's dollar-weighted movement (down), -3.91% on -$2.35B estimated flow."
    },
    {
     "name": "MU",
-    "why": "19.4% of today's dollar-weighted movement (down), -4.53% on -$788.51M estimated flow."
+    "why": "19.5% of today's dollar-weighted movement (down), -4.53% on -$796.30M estimated flow."
    },
    {
     "name": "AMZN",
@@ -75,17 +75,17 @@
    },
    {
     "name": "META",
-    "why": "5.2% of today's dollar-weighted movement (up), +3.40% on +$9.42B estimated flow."
+    "why": "5.2% of today's dollar-weighted movement (up), +3.40% on +$9.45B estimated flow."
    },
    {
     "name": "AMD",
-    "why": "5.0% of today's dollar-weighted movement (down), -1.75% on -$131.59M estimated flow."
+    "why": "4.9% of today's dollar-weighted movement (down), -1.75% on -$132.34M estimated flow."
    }
   ],
   "key_tech": [
    {
     "tech": "Crypto rails",
-    "signal": "+1.20% today, -9.87% over 5 sessions, +$943.19M estimated flow.",
+    "signal": "+1.20% today, -9.87% over 5 sessions, +$954.11M estimated flow.",
     "tickers": [
      "COIN",
      "MSTR",
@@ -95,7 +95,7 @@
    },
    {
     "tech": "Quantum",
-    "signal": "+2.81% today, -3.71% over 5 sessions, +$221.08M estimated flow.",
+    "signal": "+2.81% today, -3.71% over 5 sessions, +$222.53M estimated flow.",
     "tickers": [
      "QTUM",
      "IONQ",
@@ -121,7 +121,7 @@
    },
    {
     "tech": "China tech",
-    "signal": "-0.16% today, -2.93% over 5 sessions, +$18.67M estimated flow.",
+    "signal": "-0.16% today, -2.93% over 5 sessions, +$18.72M estimated flow.",
     "tickers": [
      "KWEB",
      "FXI"
@@ -131,7 +131,7 @@
   "stocks": [
    {
     "ticker": "MU",
-    "note": "-4.53% on 1.3x volume, -$788.51M flow."
+    "note": "-4.53% on 1.3x volume, -$796.30M flow."
    },
    {
     "ticker": "CEG",
@@ -147,8 +147,7 @@
    }
   ],
   "risks": [
-   "Only 12.4% of the equity universe sits above its 20-day average; the tape is narrow.",
-   "Risk appetite is in the bottom two quintiles; rallies are more likely to be sold."
+   "Only 12.4% of the equity universe sits above its 20-day average; the tape is narrow."
   ],
   "watch_tomorrow": [
    "Whether today's top inflow vehicles hold their relative volume.",
@@ -159,14 +158,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-11-26T10:31:31+00:00",
+  "started": "2026-11-27T10:35:43+00:00",
   "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 2619. To increase, visit https://openrouter.ai/workspaces/default/keys/7839c18061db1e7347d06669854f1b650bf5cc99657a550275946d3df47cc916 and adjust the key's total limit\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remed"
  },
  "session": {
   "session_date": "2026-11-25",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-11-26 05:31",
+  "market_now": "2026-11-27 05:35",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-11-26T10:31:31+00:00",
+ "updated_at": "2026-11-27T10:35:43+00:00",
  "latest": "2026-11-25",
  "sessions": [
   {
    "date": "2026-11-25",
-   "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.42B on 1.2x volume, +3.40%.",
-   "regime": "risk-off",
-   "regime_score": 39.0,
+   "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",
+   "regime": "mixed",
+   "regime_score": 41.4,
    "spy": -0.002894,
    "pct_up": 50.6
   },
