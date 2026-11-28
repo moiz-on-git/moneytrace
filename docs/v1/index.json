@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-11-27T10:35:43+00:00",
- "latest": "2026-11-25",
+ "updated_at": "2026-11-28T09:51:54+00:00",
+ "latest": "2026-11-27",
  "sessions": [
+  {
+   "date": "2026-11-27",
+   "headline": "Equities surge with near-universal breadth; semis lead as MU and TSLA draw $10B+ each.",
+   "regime": "mixed",
+   "regime_score": 55.3,
+   "spy": 0.016213,
+   "pct_up": 98.9
+  },
   {
    "date": "2026-11-25",
    "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",

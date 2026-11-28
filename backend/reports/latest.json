@@ -1,171 +1,132 @@
 {
- "generated_at": "2026-11-27T10:35:43+00:00",
- "session_date": "2026-11-25",
+ "generated_at": "2026-11-28T09:51:54+00:00",
+ "session_date": "2026-11-27",
  "brief": {
   "regime": "mixed",
-  "headline": "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",
+  "headline": "Equities surge with near-universal breadth; semis lead as MU and TSLA draw $10B+ each.",
   "tldr": [
-   "Largest estimated inflow: META (Meta Platforms) at +$9.45B on 1.2x volume, +3.40%.",
-   "Largest estimated outflow: NVDA (NVIDIA) at -$2.35B, -3.91%.",
-   "Breadth 50.6% advancing across 89 equity instruments; 12.4% above their 20-day average.",
-   "Risk appetite reads mixed at 41.4/100."
+   "SPY +1.62% with 98.9% of stocks up, dollar breadth 99.8%.",
+   "MU +7.6% accounts for 20.5% of session's dollar-weighted move.",
+   "QQQ +2.69% sees $16.9B inflow, reversing prior outflow.",
+   "Gold miners GDX +7.2% on 1.23x volume, 98th percentile move."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "META",
-    "evidence": "+$9.45B estimated net flow, +3.40%, 1.2x relative volume.",
+    "theme": "Mega-cap tech",
+    "evidence": "SPY and QQQ saw $18.6B and $16.9B inflows, reversing prior outflows.",
     "vehicles": [
-     "META"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "AAPL",
-    "evidence": "+$3.28B estimated net flow, +0.43%, 1.3x relative volume.",
-    "vehicles": [
-     "AAPL"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "IWM",
-    "evidence": "+$2.25B estimated net flow, +0.65%, 1.3x relative volume.",
-    "vehicles": [
-     "IWM"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "NVDA",
-    "evidence": "-$2.35B estimated net flow, -3.91%, 1.0x relative volume.",
-    "vehicles": [
-     "NVDA"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "AMZN",
-    "evidence": "-$2.23B estimated net flow, -3.12%, 1.3x relative volume.",
-    "vehicles": [
+     "SPY",
+     "QQQ",
+     "TSLA",
      "AMZN"
     ]
    },
    {
-    "direction": "out",
-    "theme": "MSFT",
-    "evidence": "-$1.03B estimated net flow, -1.25%, 0.9x relative volume.",
+    "direction": "in",
+    "theme": "Semiconductors",
+    "evidence": "MU drew $10.3B, 20.5% of session's dollar-weighted move, 91st percentile.",
     "vehicles": [
-     "MSFT"
+     "MU",
+     "AMD",
+     "AVGO"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "Long-duration Treasuries",
+    "evidence": "TLT lost $2.87B as yields rose 8.8 bps, reversing prior inflow.",
+    "vehicles": [
+     "TLT"
     ]
    }
   ],
   "who_is_driving": [
    {
-    "name": "NVDA",
-    "why": "28.9% of today's dollar-weighted movement (down), -3.91% on -$2.35B estimated flow."
-   },
-   {
     "name": "MU",
-    "why": "19.5% of today's dollar-weighted movement (down), -4.53% on -$796.30M estimated flow."
+    "why": "Micron +7.6% on 0.71x volume, contributed 20.5% of session's dollar-weighted move, 91st percentile of its past year."
    },
    {
-    "name": "AMZN",
-    "why": "6.4% of today's dollar-weighted movement (down), -3.12% on -$2.23B estimated flow."
+    "name": "TSLA",
+    "why": "Tesla +5.2% on 0.88x volume, contributed 8.6% of move, 97th percentile."
    },
    {
-    "name": "META",
-    "why": "5.2% of today's dollar-weighted movement (up), +3.40% on +$9.45B estimated flow."
-   },
-   {
-    "name": "AMD",
-    "why": "4.9% of today's dollar-weighted movement (down), -1.75% on -$132.34M estimated flow."
+    "name": "EWZ",
+    "why": "Brazil ETF +9.8% on 2.2x volume, contributed 4.0% of move, unusual mover with 2.2x normal volume."
    }
   ],
   "key_tech": [
    {
-    "tech": "Crypto rails",
-    "signal": "+1.20% today, -9.87% over 5 sessions, +$954.11M estimated flow.",
+    "tech": "AI compute & semis",
+    "signal": "Saw $21.9B inflow, led by MU +7.6%, breadth 100% up.",
     "tickers": [
-     "COIN",
-     "MSTR",
-     "HOOD",
-     "MARA"
+     "SMH"
     ]
    },
    {
     "tech": "Quantum",
-    "signal": "+2.81% today, -3.71% over 5 sessions, +$222.53M estimated flow.",
+    "signal": "Basket +6.1% on $225M inflow, led by RGTI +8.7%.",
     "tickers": [
-     "QTUM",
-     "IONQ",
-     "RGTI"
+     "QTUM"
     ]
    },
    {
-    "tech": "Energy transition",
-    "signal": "+0.82% today, -4.89% over 5 sessions, +$135.94M estimated flow.",
+    "tech": "AI power & grid",
+    "signal": "Basket +4.0% on $301M inflow, led by OKLO +7.1%.",
     "tickers": [
-     "TAN",
-     "ICLN",
-     "LIT",
-     "COPX"
-    ]
-   },
-   {
-    "tech": "Defense",
-    "signal": "+0.95% today, -0.89% over 5 sessions, +$50.21M estimated flow.",
-    "tickers": [
-     "ITA"
+     "NLR"
     ]
    },
    {
     "tech": "China tech",
-    "signal": "-0.16% today, -2.93% over 5 sessions, +$18.72M estimated flow.",
+    "signal": "Basket +3.3% on $330M inflow, led by KWEB +4.4%.",
     "tickers": [
-     "KWEB",
-     "FXI"
+     "KWEB"
     ]
    }
   ],
   "stocks": [
    {
     "ticker": "MU",
-    "note": "-4.53% on 1.3x volume, -$796.30M flow."
+    "note": "+7.6%, 20.5% of session's dollar-weighted move, 91st percentile."
    },
    {
-    "ticker": "CEG",
-    "note": "-3.90% on 1.3x volume, -$328.94M flow."
+    "ticker": "TSLA",
+    "note": "+5.2%, 97th percentile, $9.9B inflow."
    },
    {
     "ticker": "GDX",
-    "note": "+3.53% on 1.6x volume, +$2.07B flow."
-   },
-   {
-    "ticker": "AMZN",
-    "note": "-3.12% on 1.3x volume, -$2.23B flow."
+    "note": "+7.2%, 98th percentile, 1.23x volume."
    }
   ],
   "risks": [
-   "Only 12.4% of the equity universe sits above its 20-day average; the tape is narrow."
+   "Rising yields: 10Y up 8.8 bps to 4.936%, could weigh on duration-sensitive tech.",
+   "Crypto outflows: BTC -0.6% with $3.3B outflow, signaling caution in speculative assets."
   ],
   "watch_tomorrow": [
-   "Whether today's top inflow vehicles hold their relative volume.",
-   "Follow-through in the weakest sector (see rotation table)."
+   "Whether MU holds its 7.6% gain and continues to lead semis.",
+   "If TLT outflow persists, indicating bond selloff deepens."
   ],
-  "confidence": null,
-  "generated_by": "fallback-templates"
+  "confidence": 0.8,
+  "generated_by": "openrouter"
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-11-27T10:35:43+00:00",
-  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 2619. To increase, visit https://openrouter.ai/workspaces/default/keys/7839c18061db1e7347d06669854f1b650bf5cc99657a550275946d3df47cc916 and adjust the key's total limit\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remed"
+  "started": "2026-11-28T09:51:55+00:00",
+  "usage": {
+   "prompt_tokens": 7053,
+   "completion_tokens": 2710,
+   "total_tokens": 9763,
+   "cost": 0.00037369108
+  },
+  "model_returned": "deepseek/deepseek-v4-flash",
+  "finish_reason": "stop"
  },
  "session": {
-  "session_date": "2026-11-25",
+  "session_date": "2026-11-27",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-11-27 05:35",
+  "market_now": "2026-11-28 04:51",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
