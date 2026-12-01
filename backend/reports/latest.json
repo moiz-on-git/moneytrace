@@ -1,132 +1,157 @@
 {
- "generated_at": "2026-11-28T09:51:54+00:00",
- "session_date": "2026-11-27",
+ "generated_at": "2026-12-01T18:46:14+00:00",
+ "session_date": "2026-12-01",
  "brief": {
-  "regime": "mixed",
-  "headline": "Equities surge with near-universal breadth; semis lead as MU and TSLA draw $10B+ each.",
+  "regime": "risk-on",
+  "headline": "Largest estimated inflow: MU (Micron) at +$8.33B on 0.7x volume, +4.81%.",
   "tldr": [
-   "SPY +1.62% with 98.9% of stocks up, dollar breadth 99.8%.",
-   "MU +7.6% accounts for 20.5% of session's dollar-weighted move.",
-   "QQQ +2.69% sees $16.9B inflow, reversing prior outflow.",
-   "Gold miners GDX +7.2% on 1.23x volume, 98th percentile move."
+   "Largest estimated inflow: MU (Micron) at +$8.33B on 0.7x volume, +4.81%.",
+   "Largest estimated outflow: MSFT (Microsoft) at -$4.98B, -2.44%.",
+   "Breadth 76.4% advancing across 89 equity instruments; 55.1% above their 20-day average.",
+   "Risk appetite reads risk-on at 65.5/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "Mega-cap tech",
-    "evidence": "SPY and QQQ saw $18.6B and $16.9B inflows, reversing prior outflows.",
+    "theme": "MU",
+    "evidence": "+$8.33B estimated net flow, +4.81%, 0.7x relative volume.",
     "vehicles": [
-     "SPY",
-     "QQQ",
-     "TSLA",
-     "AMZN"
+     "MU"
     ]
    },
    {
     "direction": "in",
-    "theme": "Semiconductors",
-    "evidence": "MU drew $10.3B, 20.5% of session's dollar-weighted move, 91st percentile.",
+    "theme": "QQQ",
+    "evidence": "+$8.18B estimated net flow, +1.48%, 0.5x relative volume.",
     "vehicles": [
-     "MU",
-     "AMD",
-     "AVGO"
+     "QQQ"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "AMD",
+    "evidence": "+$6.92B estimated net flow, +8.04%, 0.4x relative volume.",
+    "vehicles": [
+     "AMD"
     ]
    },
    {
     "direction": "out",
-    "theme": "Long-duration Treasuries",
-    "evidence": "TLT lost $2.87B as yields rose 8.8 bps, reversing prior inflow.",
+    "theme": "MSFT",
+    "evidence": "-$4.98B estimated net flow, -2.44%, 0.6x relative volume.",
     "vehicles": [
-     "TLT"
+     "MSFT"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "WMT",
+    "evidence": "-$1.39B estimated net flow, -2.23%, 0.5x relative volume.",
+    "vehicles": [
+     "WMT"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "AAPL",
+    "evidence": "-$1.18B estimated net flow, -1.05%, 0.3x relative volume.",
+    "vehicles": [
+     "AAPL"
     ]
    }
   ],
   "who_is_driving": [
    {
     "name": "MU",
-    "why": "Micron +7.6% on 0.71x volume, contributed 20.5% of session's dollar-weighted move, 91st percentile of its past year."
+    "why": "16.6% of today's dollar-weighted movement (up), +4.81% on +$8.33B estimated flow."
    },
    {
-    "name": "TSLA",
-    "why": "Tesla +5.2% on 0.88x volume, contributed 8.6% of move, 97th percentile."
+    "name": "AMD",
+    "why": "14.6% of today's dollar-weighted movement (up), +8.04% on +$6.92B estimated flow."
    },
    {
-    "name": "EWZ",
-    "why": "Brazil ETF +9.8% on 2.2x volume, contributed 4.0% of move, unusual mover with 2.2x normal volume."
+    "name": "NVDA",
+    "why": "10.7% of today's dollar-weighted movement (up), +2.16% on +$356.53M estimated flow."
+   },
+   {
+    "name": "QQQ",
+    "why": "5.9% of today's dollar-weighted movement (up), +1.48% on +$8.18B estimated flow."
+   },
+   {
+    "name": "AVGO",
+    "why": "5.4% of today's dollar-weighted movement (up), +6.17% on +$3.82B estimated flow."
    }
   ],
   "key_tech": [
    {
     "tech": "AI compute & semis",
-    "signal": "Saw $21.9B inflow, led by MU +7.6%, breadth 100% up.",
+    "signal": "+4.37% today, +1.51% over 5 sessions, +$23.16B estimated flow.",
     "tickers": [
-     "SMH"
+     "SMH",
+     "NVDA",
+     "AVGO",
+     "TSM"
     ]
    },
    {
-    "tech": "Quantum",
-    "signal": "Basket +6.1% on $225M inflow, led by RGTI +8.7%.",
+    "tech": "Crypto rails",
+    "signal": "+6.38% today, +4.43% over 5 sessions, +$11.47B estimated flow.",
     "tickers": [
-     "QTUM"
+     "COIN",
+     "MSTR",
+     "HOOD",
+     "MARA"
     ]
    },
    {
     "tech": "AI power & grid",
-    "signal": "Basket +4.0% on $301M inflow, led by OKLO +7.1%.",
+    "signal": "+4.22% today, +6.63% over 5 sessions, +$720.99M estimated flow.",
     "tickers": [
-     "NLR"
+     "GRID",
+     "NLR",
+     "URA",
+     "VST"
     ]
    },
    {
-    "tech": "China tech",
-    "signal": "Basket +3.3% on $330M inflow, led by KWEB +4.4%.",
+    "tech": "Quantum",
+    "signal": "+6.80% today, +15.66% over 5 sessions, +$418.55M estimated flow.",
     "tickers": [
-     "KWEB"
+     "QTUM",
+     "IONQ",
+     "RGTI"
+    ]
+   },
+   {
+    "tech": "Biotech",
+    "signal": "+0.45% today, +6.02% over 5 sessions, +$144.41M estimated flow.",
+    "tickers": [
+     "XBI",
+     "LLY"
     ]
    }
   ],
-  "stocks": [
-   {
-    "ticker": "MU",
-    "note": "+7.6%, 20.5% of session's dollar-weighted move, 91st percentile."
-   },
-   {
-    "ticker": "TSLA",
-    "note": "+5.2%, 97th percentile, $9.9B inflow."
-   },
-   {
-    "ticker": "GDX",
-    "note": "+7.2%, 98th percentile, 1.23x volume."
-   }
-  ],
+  "stocks": [],
   "risks": [
-   "Rising yields: 10Y up 8.8 bps to 4.936%, could weigh on duration-sensitive tech.",
-   "Crypto outflows: BTC -0.6% with $3.3B outflow, signaling caution in speculative assets."
+   "No breadth or regime red flags in today's data; the main risk is a single-name-driven tape."
   ],
   "watch_tomorrow": [
-   "Whether MU holds its 7.6% gain and continues to lead semis.",
-   "If TLT outflow persists, indicating bond selloff deepens."
+   "Whether today's top inflow vehicles hold their relative volume.",
+   "Follow-through in the weakest sector (see rotation table)."
   ],
-  "confidence": 0.8,
-  "generated_by": "openrouter"
+  "confidence": null,
+  "generated_by": "fallback-templates"
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-11-28T09:51:55+00:00",
-  "usage": {
-   "prompt_tokens": 7053,
-   "completion_tokens": 2710,
-   "total_tokens": 9763,
-   "cost": 0.00037369108
-  },
-  "model_returned": "deepseek/deepseek-v4-flash",
-  "finish_reason": "stop"
+  "started": "2026-12-01T18:46:14+00:00",
+  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 1176. To increase, visit https://openrouter.ai/workspaces/default/keys/7839c18061db1e7347d06669854f1b650bf5cc99657a550275946d3df47cc916 and adjust the key's total limit\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remed"
  },
  "session": {
-  "session_date": "2026-11-27",
-  "status": "prior session",
-  "live": false,
-  "market_now": "2026-11-28 04:51",
+  "session_date": "2026-12-01",
+  "status": "intraday",
+  "live": true,
+  "market_now": "2026-12-01 13:46",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
