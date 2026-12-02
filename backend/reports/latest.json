@@ -1,111 +1,99 @@
 {
- "generated_at": "2026-12-01T18:46:14+00:00",
- "session_date": "2026-12-01",
+ "generated_at": "2026-12-02T23:57:01+00:00",
+ "session_date": "2026-12-02",
  "brief": {
-  "regime": "risk-on",
-  "headline": "Largest estimated inflow: MU (Micron) at +$8.33B on 0.7x volume, +4.81%.",
+  "regime": "mixed",
+  "headline": "Largest estimated inflow: LLY (Eli Lilly) at +$2.43B on 1.0x volume, +2.44%.",
   "tldr": [
-   "Largest estimated inflow: MU (Micron) at +$8.33B on 0.7x volume, +4.81%.",
-   "Largest estimated outflow: MSFT (Microsoft) at -$4.98B, -2.44%.",
-   "Breadth 76.4% advancing across 89 equity instruments; 55.1% above their 20-day average.",
-   "Risk appetite reads risk-on at 65.5/100."
+   "Largest estimated inflow: LLY (Eli Lilly) at +$2.43B on 1.0x volume, +2.44%.",
+   "Largest estimated outflow: GOOGL (Alphabet) at -$6.11B, -2.78%.",
+   "Breadth 49.4% advancing across 89 equity instruments; 60.7% above their 20-day average.",
+   "Risk appetite reads mixed at 57.7/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
+    "theme": "LLY",
+    "evidence": "+$2.43B estimated net flow, +2.44%, 1.0x relative volume.",
+    "vehicles": [
+     "LLY"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "COST",
+    "evidence": "+$1.50B estimated net flow, +1.23%, 0.9x relative volume.",
+    "vehicles": [
+     "COST"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "UNH",
+    "evidence": "+$1.34B estimated net flow, +2.47%, 1.2x relative volume.",
+    "vehicles": [
+     "UNH"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "GOOGL",
+    "evidence": "-$6.11B estimated net flow, -2.78%, 1.0x relative volume.",
+    "vehicles": [
+     "GOOGL"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "NVDA",
+    "evidence": "-$4.20B estimated net flow, -3.16%, 0.6x relative volume.",
+    "vehicles": [
+     "NVDA"
+    ]
+   },
+   {
+    "direction": "out",
     "theme": "MU",
-    "evidence": "+$8.33B estimated net flow, +4.81%, 0.7x relative volume.",
+    "evidence": "-$3.58B estimated net flow, -1.65%, 0.9x relative volume.",
     "vehicles": [
      "MU"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "QQQ",
-    "evidence": "+$8.18B estimated net flow, +1.48%, 0.5x relative volume.",
-    "vehicles": [
-     "QQQ"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "AMD",
-    "evidence": "+$6.92B estimated net flow, +8.04%, 0.4x relative volume.",
-    "vehicles": [
-     "AMD"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "MSFT",
-    "evidence": "-$4.98B estimated net flow, -2.44%, 0.6x relative volume.",
-    "vehicles": [
-     "MSFT"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "WMT",
-    "evidence": "-$1.39B estimated net flow, -2.23%, 0.5x relative volume.",
-    "vehicles": [
-     "WMT"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "AAPL",
-    "evidence": "-$1.18B estimated net flow, -1.05%, 0.3x relative volume.",
-    "vehicles": [
-     "AAPL"
     ]
    }
   ],
   "who_is_driving": [
    {
+    "name": "NVDA",
+    "why": "29.5% of today's dollar-weighted movement (down), -3.16% on -$4.20B estimated flow."
+   },
+   {
     "name": "MU",
-    "why": "16.6% of today's dollar-weighted movement (up), +4.81% on +$8.33B estimated flow."
+    "why": "11.7% of today's dollar-weighted movement (down), -1.65% on -$3.58B estimated flow."
+   },
+   {
+    "name": "GOOGL",
+    "why": "8.8% of today's dollar-weighted movement (down), -2.78% on -$6.11B estimated flow."
+   },
+   {
+    "name": "INTC",
+    "why": "5.6% of today's dollar-weighted movement (down), -3.26% on -$1.05B estimated flow."
    },
    {
     "name": "AMD",
-    "why": "14.6% of today's dollar-weighted movement (up), +8.04% on +$6.92B estimated flow."
-   },
-   {
-    "name": "NVDA",
-    "why": "10.7% of today's dollar-weighted movement (up), +2.16% on +$356.53M estimated flow."
-   },
-   {
-    "name": "QQQ",
-    "why": "5.9% of today's dollar-weighted movement (up), +1.48% on +$8.18B estimated flow."
-   },
-   {
-    "name": "AVGO",
-    "why": "5.4% of today's dollar-weighted movement (up), +6.17% on +$3.82B estimated flow."
+    "why": "4.1% of today's dollar-weighted movement (down), -1.28% on -$944.66M estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "AI compute & semis",
-    "signal": "+4.37% today, +1.51% over 5 sessions, +$23.16B estimated flow.",
+    "tech": "Biotech",
+    "signal": "+2.45% today, +2.49% over 5 sessions, +$3.20B estimated flow.",
     "tickers": [
-     "SMH",
-     "NVDA",
-     "AVGO",
-     "TSM"
-    ]
-   },
-   {
-    "tech": "Crypto rails",
-    "signal": "+6.38% today, +4.43% over 5 sessions, +$11.47B estimated flow.",
-    "tickers": [
-     "COIN",
-     "MSTR",
-     "HOOD",
-     "MARA"
+     "XBI",
+     "LLY"
     ]
    },
    {
     "tech": "AI power & grid",
-    "signal": "+4.22% today, +6.63% over 5 sessions, +$720.99M estimated flow.",
+    "signal": "+0.76% today, +11.34% over 5 sessions, +$623.75M estimated flow.",
     "tickers": [
      "GRID",
      "NLR",
@@ -114,8 +102,18 @@
     ]
    },
    {
+    "tech": "Consumer",
+    "signal": "+0.02% today, -0.56% over 5 sessions, +$592.56M estimated flow.",
+    "tickers": [
+     "XRT",
+     "AMZN",
+     "WMT",
+     "COST"
+    ]
+   },
+   {
     "tech": "Quantum",
-    "signal": "+6.80% today, +15.66% over 5 sessions, +$418.55M estimated flow.",
+    "signal": "+2.53% today, +24.90% over 5 sessions, +$247.17M estimated flow.",
     "tickers": [
      "QTUM",
      "IONQ",
@@ -123,15 +121,23 @@
     ]
    },
    {
-    "tech": "Biotech",
-    "signal": "+0.45% today, +6.02% over 5 sessions, +$144.41M estimated flow.",
+    "tech": "Defense",
+    "signal": "+0.80% today, +6.74% over 5 sessions, +$25.67M estimated flow.",
     "tickers": [
-     "XBI",
-     "LLY"
+     "ITA"
     ]
    }
   ],
-  "stocks": [],
+  "stocks": [
+   {
+    "ticker": "NNE",
+    "note": "-5.50% on 1.5x volume, -$17.52M flow."
+   },
+   {
+    "ticker": "UNH",
+    "note": "+2.47% on 1.2x volume, +$1.34B flow."
+   }
+  ],
   "risks": [
    "No breadth or regime red flags in today's data; the main risk is a single-name-driven tape."
   ],
@@ -144,14 +150,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-01T18:46:14+00:00",
-  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 1176. To increase, visit https://openrouter.ai/workspaces/default/keys/7839c18061db1e7347d06669854f1b650bf5cc99657a550275946d3df47cc916 and adjust the key's total limit\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remed"
+  "started": "2026-12-02T23:57:01+00:00",
+  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.\",\"code\":402,\"metadata\":{\"reason\":\"weight_exceeds_budget\",\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\",\"provid"
  },
  "session": {
-  "session_date": "2026-12-01",
-  "status": "intraday",
+  "session_date": "2026-12-02",
+  "status": "close",
   "live": true,
-  "market_now": "2026-12-01 13:46",
+  "market_now": "2026-12-02 18:57",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

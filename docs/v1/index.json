@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-01T18:46:14+00:00",
- "latest": "2026-12-01",
+ "updated_at": "2026-12-02T23:57:01+00:00",
+ "latest": "2026-12-02",
  "sessions": [
+  {
+   "date": "2026-12-02",
+   "headline": "Largest estimated inflow: LLY (Eli Lilly) at +$2.43B on 1.0x volume, +2.44%.",
+   "regime": "mixed",
+   "regime_score": 57.7,
+   "spy": -0.000257,
+   "pct_up": 49.4
+  },
   {
    "date": "2026-12-01",
    "headline": "Largest estimated inflow: MU (Micron) at +$8.33B on 0.7x volume, +4.81%.",
