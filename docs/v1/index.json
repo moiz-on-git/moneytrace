@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-05T10:16:41+00:00",
- "latest": "2026-12-04",
+ "updated_at": "2026-12-08T12:53:12+00:00",
+ "latest": "2026-12-07",
  "sessions": [
+  {
+   "date": "2026-12-07",
+   "headline": "Largest estimated inflow: META (Meta Platforms) at +$6.17B on 1.2x volume, +3.98%.",
+   "regime": "risk-off",
+   "regime_score": 26.5,
+   "spy": -0.009532,
+   "pct_up": 21.3
+  },
   {
    "date": "2026-12-04",
    "headline": "Largest estimated inflow: LLY (Eli Lilly) at +$2.42B on 1.0x volume, +2.38%.",
