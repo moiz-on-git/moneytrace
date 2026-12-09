@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-08T12:53:12+00:00",
- "latest": "2026-12-07",
+ "updated_at": "2026-12-09T14:22:27+00:00",
+ "latest": "2026-12-08",
  "sessions": [
+  {
+   "date": "2026-12-08",
+   "headline": "Largest estimated inflow: MSFT (Microsoft) at +$12.29B on 0.9x volume, +3.99%.",
+   "regime": "risk-off",
+   "regime_score": 33.8,
+   "spy": 0.004465,
+   "pct_up": 53.9
+  },
   {
    "date": "2026-12-07",
    "headline": "Largest estimated inflow: META (Meta Platforms) at +$6.17B on 1.2x volume, +3.98%.",
