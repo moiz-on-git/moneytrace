@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T14:22:27+00:00",
- "latest": "2026-12-08",
+ "updated_at": "2026-12-10T16:27:23+00:00",
+ "latest": "2026-12-10",
  "sessions": [
+  {
+   "date": "2026-12-10",
+   "headline": "Largest estimated inflow: AVGO (Broadcom) at +$1.16B on 0.9x volume, +3.82%.",
+   "regime": "risk-off",
+   "regime_score": 34.3,
+   "spy": -0.017565,
+   "pct_up": 4.5
+  },
   {
    "date": "2026-12-08",
    "headline": "Largest estimated inflow: MSFT (Microsoft) at +$12.29B on 0.9x volume, +3.99%.",
