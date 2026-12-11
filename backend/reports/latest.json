@@ -1,137 +1,147 @@
 {
- "generated_at": "2026-12-10T16:27:23+00:00",
- "session_date": "2026-12-10",
+ "generated_at": "2026-12-11T17:43:34+00:00",
+ "session_date": "2026-12-11",
  "brief": {
   "regime": "risk-off",
-  "headline": "Largest estimated inflow: AVGO (Broadcom) at +$1.16B on 0.9x volume, +3.82%.",
+  "headline": "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
   "tldr": [
-   "Largest estimated inflow: AVGO (Broadcom) at +$1.16B on 0.9x volume, +3.82%.",
-   "Largest estimated outflow: SPY (S&P 500) at -$12.04B, -1.76%.",
-   "Breadth 4.5% advancing across 89 equity instruments; 19.1% above their 20-day average.",
-   "Risk appetite reads risk-off at 34.3/100."
+   "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
+   "Largest estimated outflow: XLE (Energy) at -$1.38B, -4.35%.",
+   "Breadth 69.7% advancing across 89 equity instruments; 22.5% above their 20-day average.",
+   "Risk appetite reads risk-off at 34.1/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "AVGO",
-    "evidence": "+$1.16B estimated net flow, +3.82%, 0.9x relative volume.",
-    "vehicles": [
-     "AVGO"
-    ]
-   },
-   {
-    "direction": "in",
     "theme": "MU",
-    "evidence": "+$942.18M estimated net flow, +1.16%, 0.7x relative volume.",
+    "evidence": "+$15.44B estimated net flow, +7.07%, 0.9x relative volume.",
     "vehicles": [
      "MU"
     ]
    },
    {
     "direction": "in",
-    "theme": "TSLA",
-    "evidence": "+$220.20M estimated net flow, +1.01%, 0.4x relative volume.",
-    "vehicles": [
-     "TSLA"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "SPY",
-    "evidence": "-$12.04B estimated net flow, -1.76%, 0.4x relative volume.",
-    "vehicles": [
-     "SPY"
-    ]
-   },
-   {
-    "direction": "out",
     "theme": "QQQ",
-    "evidence": "-$7.84B estimated net flow, -1.73%, 0.5x relative volume.",
+    "evidence": "+$8.82B estimated net flow, +1.63%, 0.6x relative volume.",
     "vehicles": [
      "QQQ"
     ]
    },
    {
-    "direction": "out",
-    "theme": "NVDA",
-    "evidence": "-$4.85B estimated net flow, -3.87%, 0.3x relative volume.",
+    "direction": "in",
+    "theme": "AVGO",
+    "evidence": "+$8.29B estimated net flow, +7.35%, 1.0x relative volume.",
     "vehicles": [
-     "NVDA"
+     "AVGO"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "XLE",
+    "evidence": "-$1.38B estimated net flow, -4.35%, 1.2x relative volume.",
+    "vehicles": [
+     "XLE"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "XOM",
+    "evidence": "-$859.13M estimated net flow, -5.10%, 0.6x relative volume.",
+    "vehicles": [
+     "XOM"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "CVX",
+    "evidence": "-$598.21M estimated net flow, -5.19%, 0.5x relative volume.",
+    "vehicles": [
+     "CVX"
     ]
    }
   ],
   "who_is_driving": [
    {
-    "name": "NVDA",
-    "why": "17.7% of today's dollar-weighted movement (down), -3.87% on -$4.85B estimated flow."
+    "name": "MU",
+    "why": "33.7% of today's dollar-weighted movement (up), +7.07% on +$15.44B estimated flow."
    },
    {
     "name": "AVGO",
-    "why": "10.1% of today's dollar-weighted movement (up), +3.82% on +$1.16B estimated flow."
+    "why": "14.8% of today's dollar-weighted movement (up), +7.35% on +$8.29B estimated flow."
+   },
+   {
+    "name": "META",
+    "why": "9.1% of today's dollar-weighted movement (up), +5.34% on +$6.74B estimated flow."
    },
    {
     "name": "QQQ",
-    "why": "8.8% of today's dollar-weighted movement (down), -1.73% on -$7.84B estimated flow."
+    "why": "6.9% of today's dollar-weighted movement (up), +1.63% on +$8.82B estimated flow."
    },
    {
-    "name": "SPY",
-    "why": "8.4% of today's dollar-weighted movement (down), -1.76% on -$12.04B estimated flow."
-   },
-   {
-    "name": "MU",
-    "why": "6.5% of today's dollar-weighted movement (up), +1.16% on +$942.18M estimated flow."
+    "name": "AMD",
+    "why": "4.0% of today's dollar-weighted movement (up), +3.52% on +$1.93B estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "Cybersecurity",
-    "signal": "-0.67% today, -1.78% over 5 sessions, -$4.41M estimated flow.",
+    "tech": "AI compute & semis",
+    "signal": "+3.96% today, -2.06% over 5 sessions, +$29.91B estimated flow.",
     "tickers": [
-     "HACK"
+     "SMH",
+     "NVDA",
+     "AVGO",
+     "TSM"
     ]
    },
    {
-    "tech": "Robotics & automation",
-    "signal": "-2.51% today, -5.95% over 5 sessions, -$9.75M estimated flow.",
+    "tech": "Consumer",
+    "signal": "+0.98% today, -1.49% over 5 sessions, +$1.04B estimated flow.",
     "tickers": [
-     "BOTZ"
+     "XRT",
+     "AMZN",
+     "WMT",
+     "COST"
     ]
    },
    {
-    "tech": "Defense",
-    "signal": "-1.51% today, -1.17% over 5 sessions, -$22.77M estimated flow.",
+    "tech": "China tech",
+    "signal": "+3.10% today, +4.39% over 5 sessions, +$670.95M estimated flow.",
     "tickers": [
-     "ITA"
+     "KWEB",
+     "FXI"
     ]
    },
    {
-    "tech": "Energy transition",
-    "signal": "-2.70% today, -5.66% over 5 sessions, -$73.67M estimated flow.",
+    "tech": "Biotech",
+    "signal": "+0.83% today, -3.54% over 5 sessions, +$389.23M estimated flow.",
     "tickers": [
-     "TAN",
-     "ICLN",
-     "LIT",
-     "COPX"
+     "XBI",
+     "LLY"
     ]
    },
    {
-    "tech": "Quantum",
-    "signal": "-3.02% today, -8.62% over 5 sessions, -$148.91M estimated flow.",
+    "tech": "Software & cloud",
+    "signal": "+0.12% today, -3.54% over 5 sessions, +$363.00M estimated flow.",
     "tickers": [
-     "QTUM",
-     "IONQ",
-     "RGTI"
+     "IGV",
+     "SKYY",
+     "MSFT",
+     "ORCL"
     ]
    }
   ],
   "stocks": [
    {
-    "ticker": "ADBE",
-    "note": "-2.87% on 1.7x volume, -$457.63M flow."
+    "ticker": "JETS",
+    "note": "+8.13% on 1.3x volume, +$80.88M flow."
+   },
+   {
+    "ticker": "XLE",
+    "note": "-4.35% on 1.2x volume, -$1.38B flow."
    }
   ],
   "risks": [
-   "Only 19.1% of the equity universe sits above its 20-day average; the tape is narrow.",
+   "Only 22.5% of the equity universe sits above its 20-day average; the tape is narrow.",
    "Risk appetite is in the bottom two quintiles; rallies are more likely to be sold."
   ],
   "watch_tomorrow": [
@@ -143,14 +153,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-10T16:27:23+00:00",
+  "started": "2026-12-11T17:43:34+00:00",
   "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 2352. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower ma"
  },
  "session": {
-  "session_date": "2026-12-10",
+  "session_date": "2026-12-11",
   "status": "intraday",
   "live": true,
-  "market_now": "2026-12-10 11:27",
+  "market_now": "2026-12-11 12:43",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

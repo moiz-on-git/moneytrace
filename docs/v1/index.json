@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T16:27:23+00:00",
- "latest": "2026-12-10",
+ "updated_at": "2026-12-11T17:43:34+00:00",
+ "latest": "2026-12-11",
  "sessions": [
+  {
+   "date": "2026-12-11",
+   "headline": "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
+   "regime": "risk-off",
+   "regime_score": 34.1,
+   "spy": 0.007989,
+   "pct_up": 69.7
+  },
   {
    "date": "2026-12-10",
    "headline": "Largest estimated inflow: AVGO (Broadcom) at +$1.16B on 0.9x volume, +3.82%.",
