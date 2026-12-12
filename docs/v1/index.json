@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T17:43:34+00:00",
+ "updated_at": "2026-12-12T16:36:06+00:00",
  "latest": "2026-12-11",
  "sessions": [
   {
    "date": "2026-12-11",
-   "headline": "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
+   "headline": "Semis dominate flows; energy, small caps hammered in risk-off rotation",
    "regime": "risk-off",
-   "regime_score": 34.1,
-   "spy": 0.007989,
-   "pct_up": 69.7
+   "regime_score": 35.4,
+   "spy": 0.002544,
+   "pct_up": 52.8
   },
   {
    "date": "2026-12-10",

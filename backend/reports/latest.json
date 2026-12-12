@@ -1,166 +1,137 @@
 {
- "generated_at": "2026-12-11T17:43:34+00:00",
+ "generated_at": "2026-12-12T16:36:06+00:00",
  "session_date": "2026-12-11",
  "brief": {
-  "regime": "risk-off",
-  "headline": "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
+  "regime": "rotation",
+  "headline": "Semis dominate flows; energy, small caps hammered in risk-off rotation",
   "tldr": [
-   "Largest estimated inflow: MU (Micron) at +$15.44B on 0.9x volume, +7.07%.",
-   "Largest estimated outflow: XLE (Energy) at -$1.38B, -4.35%.",
-   "Breadth 69.7% advancing across 89 equity instruments; 22.5% above their 20-day average.",
-   "Risk appetite reads risk-off at 34.1/100."
+   "Broadcom surged 8.7% on 2.3x volume, leading $53B AI semi inflow",
+   "Energy sector -4.8% with $3.3B outflow, XLE at 0th percentile",
+   "Russell 2000 dropped 0.3%, extending outflow streak to 6 days"
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "MU",
-    "evidence": "+$15.44B estimated net flow, +7.07%, 0.9x relative volume.",
+    "theme": "AI compute & semis",
+    "evidence": "Received $53.1B in flow, all constituents up, AVGO and MU each contributed >20% of session's dollar move",
     "vehicles": [
-     "MU"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "QQQ",
-    "evidence": "+$8.82B estimated net flow, +1.63%, 0.6x relative volume.",
-    "vehicles": [
-     "QQQ"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "AVGO",
-    "evidence": "+$8.29B estimated net flow, +7.35%, 1.0x relative volume.",
-    "vehicles": [
-     "AVGO"
+     "AVGO",
+     "MU",
+     "SMH"
     ]
    },
    {
     "direction": "out",
-    "theme": "XLE",
-    "evidence": "-$1.38B estimated net flow, -4.35%, 1.2x relative volume.",
+    "theme": "Energy & oil",
+    "evidence": "XLE had 2.2x volume, -4.8% return, $3.3B outflow at 0th percentile of annual moves",
     "vehicles": [
-     "XLE"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "XOM",
-    "evidence": "-$859.13M estimated net flow, -5.10%, 0.6x relative volume.",
-    "vehicles": [
-     "XOM"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "CVX",
-    "evidence": "-$598.21M estimated net flow, -5.19%, 0.5x relative volume.",
-    "vehicles": [
+     "XLE",
+     "XOM",
      "CVX"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "Small caps & regional banks",
+    "evidence": "IWM outflow streak now 6 days (-$9.1B cumulative), KRE down 1.9% on 1.79x volume",
+    "vehicles": [
+     "IWM",
+     "KRE"
     ]
    }
   ],
   "who_is_driving": [
    {
-    "name": "MU",
-    "why": "33.7% of today's dollar-weighted movement (up), +7.07% on +$15.44B estimated flow."
-   },
-   {
     "name": "AVGO",
-    "why": "14.8% of today's dollar-weighted movement (up), +7.35% on +$8.29B estimated flow."
+    "why": "Biggest single driver: +8.7% return, $18.8B inflow at 99.6th percentile, 2.3x volume, 20.9% of session's dollar move"
    },
    {
-    "name": "META",
-    "why": "9.1% of today's dollar-weighted movement (up), +5.34% on +$6.74B estimated flow."
+    "name": "MU",
+    "why": "Largest flow: $20.8B inflow, +6.6% return, 1.34x volume, 24.9% share of session's move"
    },
    {
-    "name": "QQQ",
-    "why": "6.9% of today's dollar-weighted movement (up), +1.63% on +$8.82B estimated flow."
-   },
-   {
-    "name": "AMD",
-    "why": "4.0% of today's dollar-weighted movement (up), +3.52% on +$1.93B estimated flow."
+    "name": "XLE",
+    "why": "Sector-level selling: -4.8% return, $3.3B outflow, 2.2x volume, 0th percentile of annual moves"
    }
   ],
   "key_tech": [
    {
     "tech": "AI compute & semis",
-    "signal": "+3.96% today, -2.06% over 5 sessions, +$29.91B estimated flow.",
+    "signal": "Massive capital concentration: basket up 4.2%, $53.1B flow, 100% breadth up",
     "tickers": [
      "SMH",
-     "NVDA",
      "AVGO",
-     "TSM"
+     "MU",
+     "NVDA"
     ]
    },
    {
-    "tech": "Consumer",
-    "signal": "+0.98% today, -1.49% over 5 sessions, +$1.04B estimated flow.",
+    "tech": "AI power & grid",
+    "signal": "Sold off -1.5% with $1.8B outflow, Vistra -4.7% and CEG -3.1% leading weakness",
     "tickers": [
-     "XRT",
-     "AMZN",
-     "WMT",
-     "COST"
+     "CEG",
+     "VST"
     ]
    },
    {
-    "tech": "China tech",
-    "signal": "+3.10% today, +4.39% over 5 sessions, +$670.95M estimated flow.",
+    "tech": "Crypto rails",
+    "signal": "High-beta liquidity proxy dumped -5.0%, MSTR -6.5%, MARA -8.7% on below-average volume",
     "tickers": [
-     "KWEB",
-     "FXI"
-    ]
-   },
-   {
-    "tech": "Biotech",
-    "signal": "+0.83% today, -3.54% over 5 sessions, +$389.23M estimated flow.",
-    "tickers": [
-     "XBI",
-     "LLY"
+     "MSTR",
+     "MARA"
     ]
    },
    {
     "tech": "Software & cloud",
-    "signal": "+0.12% today, -3.54% over 5 sessions, +$363.00M estimated flow.",
+    "signal": "Basket -0.6% with $734M outflow, Salesforce -2.9% while ADBE up 1.9%, breadth 33%",
     "tickers": [
-     "IGV",
-     "SKYY",
-     "MSFT",
-     "ORCL"
+     "CRM",
+     "ADBE"
     ]
    }
   ],
   "stocks": [
    {
-    "ticker": "JETS",
-    "note": "+8.13% on 1.3x volume, +$80.88M flow."
+    "ticker": "AVGO",
+    "note": "3-day inflow streak, $20.4B cumulative, +8.7% on 2.3x volume at 99.6th percentile"
    },
    {
-    "ticker": "XLE",
-    "note": "-4.35% on 1.2x volume, -$1.38B flow."
+    "ticker": "MU",
+    "note": "2-day inflow streak, $21.7B cumulative, largest single stock flow today at $20.8B"
+   },
+   {
+    "ticker": "XOM",
+    "note": "Energy rout: -5.3% return, 1.46x volume, 2-day outflow streak, 0th percentile of annual moves"
    }
   ],
   "risks": [
-   "Only 22.5% of the equity universe sits above its 20-day average; the tape is narrow.",
-   "Risk appetite is in the bottom two quintiles; rallies are more likely to be sold."
+   "Only 18% of stocks above 20-day average despite semis surge; narrow leadership could unwind quickly",
+   "VIX at 23.25 dropping 11.4% but still elevated; any macro shock could reverse the tech bid"
   ],
   "watch_tomorrow": [
-   "Whether today's top inflow vehicles hold their relative volume.",
-   "Follow-through in the weakest sector (see rotation table)."
+   "Whether AVGO and MU extend inflows after massive moves; streak days suggest momentum but high rvol may fade",
+   "Energy sector: if XLE bounces from 0th percentile or continues liquidation, sets tone for reflation trade"
   ],
-  "confidence": null,
-  "generated_by": "fallback-templates"
+  "confidence": 0.7,
+  "generated_by": "openrouter"
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-11T17:43:34+00:00",
-  "error": "OpenRouter auth/credit error 402: {\"error\":{\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 3800 tokens, but can only afford 2352. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower ma"
+  "started": "2026-12-12T16:36:06+00:00",
+  "usage": {
+   "prompt_tokens": 7665,
+   "completion_tokens": 1760,
+   "total_tokens": 9425,
+   "cost": 0.0004807313
+  },
+  "model_returned": "deepseek/deepseek-v4-flash",
+  "finish_reason": "stop"
  },
  "session": {
   "session_date": "2026-12-11",
-  "status": "intraday",
-  "live": true,
-  "market_now": "2026-12-11 12:43",
+  "status": "prior session",
+  "live": false,
+  "market_now": "2026-12-12 11:36",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
