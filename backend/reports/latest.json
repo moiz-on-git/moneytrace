@@ -1,137 +1,175 @@
 {
- "generated_at": "2026-12-12T16:36:06+00:00",
- "session_date": "2026-12-11",
+ "generated_at": "2026-12-15T21:16:57+00:00",
+ "session_date": "2026-12-15",
  "brief": {
-  "regime": "rotation",
-  "headline": "Semis dominate flows; energy, small caps hammered in risk-off rotation",
+  "regime": "risk-off",
+  "headline": "Largest estimated inflow: ORCL (Oracle) at +$8.18B on 3.5x volume, +9.89%.",
   "tldr": [
-   "Broadcom surged 8.7% on 2.3x volume, leading $53B AI semi inflow",
-   "Energy sector -4.8% with $3.3B outflow, XLE at 0th percentile",
-   "Russell 2000 dropped 0.3%, extending outflow streak to 6 days"
+   "Largest estimated inflow: ORCL (Oracle) at +$8.18B on 3.5x volume, +9.89%.",
+   "Largest estimated outflow: SPY (S&P 500) at -$37.32B, -1.27%.",
+   "Breadth 20.2% advancing across 89 equity instruments; 14.6% above their 20-day average.",
+   "Risk appetite reads risk-off at 27.9/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "AI compute & semis",
-    "evidence": "Received $53.1B in flow, all constituents up, AVGO and MU each contributed >20% of session's dollar move",
+    "theme": "ORCL",
+    "evidence": "+$8.18B estimated net flow, +9.89%, 3.5x relative volume.",
     "vehicles": [
-     "AVGO",
-     "MU",
-     "SMH"
+     "ORCL"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "AMD",
+    "evidence": "+$1.29B estimated net flow, +1.78%, 0.7x relative volume.",
+    "vehicles": [
+     "AMD"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "CEG",
+    "evidence": "+$337.60M estimated net flow, +2.79%, 1.3x relative volume.",
+    "vehicles": [
+     "CEG"
     ]
    },
    {
     "direction": "out",
-    "theme": "Energy & oil",
-    "evidence": "XLE had 2.2x volume, -4.8% return, $3.3B outflow at 0th percentile of annual moves",
+    "theme": "SPY",
+    "evidence": "-$37.32B estimated net flow, -1.27%, 1.2x relative volume.",
     "vehicles": [
-     "XLE",
-     "XOM",
-     "CVX"
+     "SPY"
     ]
    },
    {
     "direction": "out",
-    "theme": "Small caps & regional banks",
-    "evidence": "IWM outflow streak now 6 days (-$9.1B cumulative), KRE down 1.9% on 1.79x volume",
+    "theme": "NVDA",
+    "evidence": "-$18.74B estimated net flow, -3.56%, 0.8x relative volume.",
     "vehicles": [
-     "IWM",
-     "KRE"
+     "NVDA"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "AAPL",
+    "evidence": "-$9.27B estimated net flow, -1.50%, 0.9x relative volume.",
+    "vehicles": [
+     "AAPL"
     ]
    }
   ],
   "who_is_driving": [
    {
-    "name": "AVGO",
-    "why": "Biggest single driver: +8.7% return, $18.8B inflow at 99.6th percentile, 2.3x volume, 20.9% of session's dollar move"
+    "name": "NVDA",
+    "why": "19.7% of today's dollar-weighted movement (down), -3.56% on -$18.74B estimated flow."
    },
    {
-    "name": "MU",
-    "why": "Largest flow: $20.8B inflow, +6.6% return, 1.34x volume, 24.9% share of session's move"
+    "name": "ORCL",
+    "why": "16.5% of today's dollar-weighted movement (up), +9.89% on +$8.18B estimated flow."
    },
    {
-    "name": "XLE",
-    "why": "Sector-level selling: -4.8% return, $3.3B outflow, 2.2x volume, 0th percentile of annual moves"
+    "name": "SPY",
+    "why": "10.2% of today's dollar-weighted movement (down), -1.27% on -$37.32B estimated flow."
+   },
+   {
+    "name": "EWY",
+    "why": "6.1% of today's dollar-weighted movement (down), -14.53% on -$1.95B estimated flow."
+   },
+   {
+    "name": "QQQ",
+    "why": "3.3% of today's dollar-weighted movement (down), -0.83% on -$8.25B estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "AI compute & semis",
-    "signal": "Massive capital concentration: basket up 4.2%, $53.1B flow, 100% breadth up",
+    "tech": "Software & cloud",
+    "signal": "+0.76% today, -5.78% over 5 sessions, +$2.23B estimated flow.",
     "tickers": [
-     "SMH",
-     "AVGO",
-     "MU",
-     "NVDA"
+     "IGV",
+     "SKYY",
+     "MSFT",
+     "ORCL"
+    ]
+   },
+   {
+    "tech": "Quantum",
+    "signal": "+4.08% today, -3.33% over 5 sessions, +$359.59M estimated flow.",
+    "tickers": [
+     "QTUM",
+     "IONQ",
+     "RGTI"
     ]
    },
    {
     "tech": "AI power & grid",
-    "signal": "Sold off -1.5% with $1.8B outflow, Vistra -4.7% and CEG -3.1% leading weakness",
+    "signal": "-0.07% today, -4.47% over 5 sessions, +$338.44M estimated flow.",
     "tickers": [
-     "CEG",
+     "GRID",
+     "NLR",
+     "URA",
      "VST"
     ]
    },
    {
-    "tech": "Crypto rails",
-    "signal": "High-beta liquidity proxy dumped -5.0%, MSTR -6.5%, MARA -8.7% on below-average volume",
+    "tech": "Cybersecurity",
+    "signal": "+1.96% today, -5.54% over 5 sessions, +$32.30M estimated flow.",
     "tickers": [
-     "MSTR",
-     "MARA"
+     "HACK"
     ]
    },
    {
-    "tech": "Software & cloud",
-    "signal": "Basket -0.6% with $734M outflow, Salesforce -2.9% while ADBE up 1.9%, breadth 33%",
+    "tech": "Robotics & automation",
+    "signal": "-0.20% today, -2.78% over 5 sessions, -$2.66M estimated flow.",
     "tickers": [
-     "CRM",
-     "ADBE"
+     "BOTZ"
     ]
    }
   ],
   "stocks": [
    {
-    "ticker": "AVGO",
-    "note": "3-day inflow streak, $20.4B cumulative, +8.7% on 2.3x volume at 99.6th percentile"
+    "ticker": "EWY",
+    "note": "-14.53% on 1.3x volume, -$1.95B flow."
    },
    {
-    "ticker": "MU",
-    "note": "2-day inflow streak, $21.7B cumulative, largest single stock flow today at $20.8B"
+    "ticker": "ORCL",
+    "note": "+9.89% on 3.5x volume, +$8.18B flow."
    },
    {
-    "ticker": "XOM",
-    "note": "Energy rout: -5.3% return, 1.46x volume, 2-day outflow streak, 0th percentile of annual moves"
+    "ticker": "ADBE",
+    "note": "-3.32% on 1.5x volume, -$872.91M flow."
+   },
+   {
+    "ticker": "EEM",
+    "note": "-2.96% on 1.4x volume, -$2.20B flow."
+   },
+   {
+    "ticker": "CEG",
+    "note": "+2.79% on 1.3x volume, +$337.60M flow."
    }
   ],
   "risks": [
-   "Only 18% of stocks above 20-day average despite semis surge; narrow leadership could unwind quickly",
-   "VIX at 23.25 dropping 11.4% but still elevated; any macro shock could reverse the tech bid"
+   "Only 14.6% of the equity universe sits above its 20-day average; the tape is narrow.",
+   "Risk appetite is in the bottom two quintiles; rallies are more likely to be sold."
   ],
   "watch_tomorrow": [
-   "Whether AVGO and MU extend inflows after massive moves; streak days suggest momentum but high rvol may fade",
-   "Energy sector: if XLE bounces from 0th percentile or continues liquidation, sets tone for reflation trade"
+   "Whether today's top inflow vehicles hold their relative volume.",
+   "Follow-through in the weakest sector (see rotation table)."
   ],
-  "confidence": 0.7,
-  "generated_by": "openrouter"
+  "confidence": null,
+  "generated_by": "fallback-templates"
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-12T16:36:06+00:00",
-  "usage": {
-   "prompt_tokens": 7665,
-   "completion_tokens": 1760,
-   "total_tokens": 9425,
-   "cost": 0.0004807313
-  },
-  "model_returned": "deepseek/deepseek-v4-flash",
-  "finish_reason": "stop"
+  "started": "2026-12-15T21:16:57+00:00",
+  "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
-  "session_date": "2026-12-11",
-  "status": "prior session",
-  "live": false,
-  "market_now": "2026-12-12 11:36",
+  "session_date": "2026-12-15",
+  "status": "close",
+  "live": true,
+  "market_now": "2026-12-15 16:16",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
