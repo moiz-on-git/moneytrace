@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T21:16:57+00:00",
- "latest": "2026-12-15",
+ "updated_at": "2026-12-16T13:13:38+00:00",
+ "latest": "2026-12-14",
  "sessions": [
   {
    "date": "2026-12-15",
@@ -10,6 +10,14 @@
    "regime_score": 27.9,
    "spy": -0.012704,
    "pct_up": 20.2
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Largest estimated inflow: TSLA (Tesla) at +$7.34B on 1.3x volume, +3.84%.",
+   "regime": "risk-off",
+   "regime_score": 29.5,
+   "spy": -0.011144,
+   "pct_up": 15.7
   },
   {
    "date": "2026-12-11",
