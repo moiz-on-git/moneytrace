@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-16T13:13:38+00:00",
- "latest": "2026-12-14",
+ "updated_at": "2026-12-17T08:07:17+00:00",
+ "latest": "2026-12-16",
  "sessions": [
+  {
+   "date": "2026-12-16",
+   "headline": "Largest estimated inflow: MU (Micron) at +$24.76B on 1.3x volume, +7.87%.",
+   "regime": "risk-off",
+   "regime_score": 30.1,
+   "spy": 0.011008,
+   "pct_up": 74.2
+  },
   {
    "date": "2026-12-15",
    "headline": "Largest estimated inflow: ORCL (Oracle) at +$8.18B on 3.5x volume, +9.89%.",
