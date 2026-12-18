@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-17T08:07:17+00:00",
- "latest": "2026-12-16",
+ "updated_at": "2026-12-18T07:49:13+00:00",
+ "latest": "2026-12-17",
  "sessions": [
+  {
+   "date": "2026-12-17",
+   "headline": "Largest estimated inflow: SPY (S&P 500) at +$54.04B on 1.3x volume, +3.30%.",
+   "regime": "risk-on",
+   "regime_score": 62.7,
+   "spy": 0.033024,
+   "pct_up": 98.9
+  },
   {
    "date": "2026-12-16",
    "headline": "Largest estimated inflow: MU (Micron) at +$24.76B on 1.3x volume, +7.87%.",
