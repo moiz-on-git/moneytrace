@@ -1,22 +1,22 @@
-# Money Trace - 2026-12-18
+# Money Trace - 2026-12-21
 
-**Session:** prior session (America/New_York) | **Generated:** 2026-12-19T07:31:02+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
+**Session:** prior session (America/New_York) | **Generated:** 2026-12-22T08:32:31+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
 
-> **Largest estimated inflow: SPY (S&P 500) at +$46.94B on 1.7x volume, +1.48%.**
+> **Largest estimated inflow: SPY (S&P 500) at +$7.65B on 0.8x volume, +0.56%.**
 
 ```
-Risk appetite [#############-------] 64/100  RISK-ON
-Breadth       82.0% advancing (73 up / 16 down)  |  58.4% above 20d MA  |  median +1.23%
-Tape          SPY +1.48%  QQQ +1.57%  IWM +0.71%  RSP +1.16%
-Crypto        BTC +2.99%  |  VIX 17.39
+Risk appetite [##############------] 72/100  RISK-ON
+Breadth       67.4% advancing (60 up / 29 down)  |  62.9% above 20d MA  |  median +0.46%
+Tape          SPY +0.56%  QQQ +0.19%  IWM +0.29%  RSP +0.26%
+Crypto        BTC +0.73%  |  VIX 17.47
 ```
 
 **The short version**
 
-- Largest estimated inflow: SPY (S&P 500) at +$46.94B on 1.7x volume, +1.48%.
-- Largest estimated outflow: MU (Micron) at -$6.07B, -6.22%.
-- Breadth 82.0% advancing across 89 equity instruments; 58.4% above their 20-day average.
-- Risk appetite reads risk-on at 63.8/100.
+- Largest estimated inflow: SPY (S&P 500) at +$7.65B on 0.8x volume, +0.56%.
+- Largest estimated outflow: AMD (AMD) at -$1.16B, -1.54%.
+- Breadth 67.4% advancing across 89 equity instruments; 62.9% above their 20-day average.
+- Risk appetite reads risk-on at 71.8/100.
 
 ## 1. Where the money moved
 
@@ -24,86 +24,85 @@ Crypto        BTC +2.99%  |  VIX 17.39
 
 | Group          | Net flow (est) | Dollar volume | Avg move |
 | -------------- | -------------: | ------------: | -------: |
-| Mega-cap tech  |      +$142.58B |      $365.89B |   +1.29% |
-| Indexes        |       +$81.46B |      $131.54B |   +1.24% |
-| Single stocks  |       +$22.99B |       $57.60B |   +4.44% |
-| Sectors        |        +$9.55B |       $19.06B |   +1.31% |
-| Themes         |        +$2.16B |       $13.85B |   +1.15% |
-| Global         |        +$50.3M |        $8.81B |   -0.47% |
-| Macro          |       -$134.9M |      $428.57M |   -0.94% |
-| Credit & rates |        -$1.97B |       $10.81B |   +0.07% |
+| Mega-cap tech  |       +$21.70B |      $171.41B |   +0.62% |
+| Indexes        |        +$8.68B |       $75.67B |   +0.34% |
+| Single stocks  |        +$3.97B |       $28.07B |   -0.12% |
+| Global         |        +$2.43B |        $6.21B |   +0.97% |
+| Sectors        |       -$100.8M |       $13.19B |   +0.47% |
+| Themes         |       -$600.9M |       $10.18B |   +0.26% |
+| Credit & rates |       -$750.1M |        $9.23B |   -0.16% |
 
 **Biggest estimated inflows**
 
-| Ticker | Name        | Group         |     1D | Flow (est) | RVOL |      5D |
-| ------ | ----------- | ------------- | -----: | ---------: | ---: | ------: |
-| SPY    | S&P 500     | Indexes       | +1.48% |   +$46.94B | 1.7x |  +3.47% |
-| AAPL   | Apple       | Mega-cap tech | +2.75% |   +$45.23B | 3.6x |  -0.26% |
-| QQQ    | Nasdaq 100  | Indexes       | +1.57% |   +$29.59B | 1.3x |  +5.83% |
-| NVDA   | NVIDIA      | Mega-cap tech | +2.50% |   +$22.45B | 1.4x | +10.73% |
-| TSLA   | Tesla       | Mega-cap tech | +4.60% |   +$21.93B | 1.9x | +12.65% |
-| MSFT   | Microsoft   | Mega-cap tech | +2.95% |   +$21.56B | 2.2x |  +2.78% |
-| AMZN   | Amazon      | Mega-cap tech | +1.91% |   +$11.41B | 2.5x |  +4.75% |
-| PLTR   | Palantir    | Mega-cap tech | +4.86% |    +$7.15B | 2.6x | +13.58% |
-| XOM    | Exxon Mobil | Single stocks | +2.78% |    +$5.36B | 2.9x |  +1.16% |
-| COST   | Costco      | Single stocks | +2.09% |    +$4.68B | 2.1x |  -0.75% |
+| Ticker | Name            | Group         |     1D | Flow (est) | RVOL |      5D |
+| ------ | --------------- | ------------- | -----: | ---------: | ---: | ------: |
+| SPY    | S&P 500         | Indexes       | +0.56% |    +$7.65B | 0.8x |  +5.22% |
+| AAPL   | Apple           | Mega-cap tech | +1.26% |    +$7.59B | 1.0x |  +2.81% |
+| AMZN   | Amazon          | Mega-cap tech | +1.98% |    +$7.04B | 1.2x |  +6.45% |
+| AVGO   | Broadcom        | Mega-cap tech | +2.42% |    +$4.41B | 1.0x | +15.05% |
+| NFLX   | Netflix         | Mega-cap tech | +2.50% |    +$2.02B | 1.2x |  +6.16% |
+| GOOGL  | Alphabet        | Mega-cap tech | +2.72% |    +$1.96B | 1.2x |  +8.84% |
+| CVX    | Chevron         | Single stocks | +1.85% |    +$1.14B | 0.8x |  +3.76% |
+| VST    | Vistra          | Single stocks | +6.46% |    +$1.06B | 2.1x | +16.69% |
+| EFA    | Developed ex-US | Global        | +0.99% |   +$930.7M | 0.7x |  +1.75% |
+| XOM    | Exxon Mobil     | Single stocks | +1.03% |   +$813.3M | 1.1x |  +3.09% |
 
 **Biggest estimated outflows**
 
-| Ticker | Name             | Group         |     1D | Flow (est) | RVOL |     5D |
-| ------ | ---------------- | ------------- | -----: | ---------: | ---: | -----: |
-| MU     | Micron           | Mega-cap tech | -6.22% |    -$6.07B | 1.9x | +6.56% |
-| XBI    | Biotech          | Themes        | -1.30% |   -$781.4M | 1.4x | +1.34% |
-| LLY    | Eli Lilly        | Single stocks | -0.75% |   -$606.1M | 1.8x | -4.35% |
-| UNH    | UnitedHealth     | Single stocks | -0.54% |   -$464.1M | 1.3x | +1.64% |
-| CRM    | Salesforce       | Mega-cap tech | -0.99% |   -$394.3M | 1.8x | -3.92% |
-| EWY    | Korea            | Global        | -2.64% |   -$242.9M | 0.8x | -0.47% |
-| EEM    | Emerging markets | Global        | -0.83% |   -$201.3M | 1.1x | +0.96% |
-| TSM    | TSMC             | Mega-cap tech | -0.56% |   -$189.1M | 0.9x | +7.28% |
-| KRE    | Regional banks   | Themes        | -0.23% |   -$122.3M | 0.9x | -2.16% |
-| EWT    | Taiwan           | Global        | -2.14% |    -$51.0M | 0.7x | +5.10% |
+| Ticker | Name            | Group         |     1D | Flow (est) | RVOL |      5D |
+| ------ | --------------- | ------------- | -----: | ---------: | ---: | ------: |
+| AMD    | AMD             | Mega-cap tech | -1.54% |    -$1.16B | 0.8x | +23.61% |
+| XLP    | Cons. Staples   | Sectors       | -1.12% |    -$1.02B | 0.9x |  -1.02% |
+| TSLA   | Tesla           | Mega-cap tech | -0.46% |    -$1.02B | 0.8x |  +7.99% |
+| MU     | Micron          | Mega-cap tech | -0.79% |   -$721.9M | 0.7x |  +8.16% |
+| COST   | Costco          | Single stocks | -1.00% |   -$522.9M | 0.7x |  -0.58% |
+| CRM    | Salesforce      | Mega-cap tech | -1.47% |   -$387.8M | 0.9x |  -5.30% |
+| ASML   | ASML            | Mega-cap tech | -1.80% |   -$326.8M | 0.7x | +10.77% |
+| SMH    | Semiconductors  | Themes        | -0.73% |   -$300.1M | 0.8x | +12.60% |
+| XRT    | Retail          | Themes        | -1.34% |   -$288.3M | 1.0x |  -0.85% |
+| MSTR   | Strategy (MSTR) | Single stocks | -1.98% |   -$288.1M | 0.7x |  -1.81% |
 
 **Money that keeps moving the same way**
 
-| Ticker | Name       | Streak | Cumulative flow | 5D move |
-| ------ | ---------- | ------ | --------------: | ------: |
-| SPY    | S&P 500    | 3d in  |       +$125.41B |  +3.47% |
-| QQQ    | Nasdaq 100 | 3d in  |        +$90.34B |  +5.83% |
-| NVDA   | NVIDIA     | 3d in  |        +$89.34B | +10.73% |
-| AAPL   | Apple      | 2d in  |        +$50.56B |  -0.26% |
-| MSFT   | Microsoft  | 3d in  |        +$33.28B |  +2.78% |
-| AMD    | AMD        | 4d in  |        +$29.97B | +22.02% |
-| TSLA   | Tesla      | 2d in  |        +$25.47B | +12.65% |
-| AVGO   | Broadcom   | 4d in  |        +$23.61B | +11.47% |
+| Ticker  | Name       | Streak | Cumulative flow | 5D move |
+| ------- | ---------- | ------ | --------------: | ------: |
+| SPY     | S&P 500    | 4d in  |       +$133.06B |  +5.22% |
+| QQQ     | Nasdaq 100 | 4d in  |        +$90.44B |  +7.50% |
+| NVDA    | NVIDIA     | 4d in  |        +$89.55B | +14.42% |
+| AAPL    | Apple      | 3d in  |        +$58.14B |  +2.81% |
+| MSFT    | Microsoft  | 4d in  |        +$33.63B |  +7.14% |
+| AMZN    | Amazon     | 3d in  |        +$29.11B |  +6.45% |
+| AVGO    | Broadcom   | 5d in  |        +$28.02B | +15.05% |
+| BTC-USD | Bitcoin    | 4d in  |        +$23.16B |  +1.21% |
 
 **Flow reversals vs the prior session**
 
-- **ETH-USD** (Ethereum) flipped to net in: -$415.0M -> +$6.88B, +3.30% today.
-- **SOL-USD** (Solana) flipped to net in: -$160.2M -> +$2.57B, +4.28% today.
-- **XRP-USD** (XRP) flipped to net in: -$19.4M -> +$1.07B, +2.91% today.
-- **XBI** (Biotech) flipped to net out: +$807.6M -> -$781.4M, -1.30% today.
-- **BNB-USD** (BNB) flipped to net in: -$75.2M -> +$494.2M, +2.59% today.
-- **GC=F** (Gold futures) flipped to net out: +$54.1M -> -$134.6M, -1.52% today.
+- **HYG** (High-yield credit) flipped to net in: -$945.8M -> +$1.15B, +0.16% today.
+- **XLP** (Cons. Staples) flipped to net out: +$971.9M -> -$1.02B, -1.12% today.
+- **EEM** (Emerging markets) flipped to net in: -$201.3M -> +$434.4M, +0.86% today.
+- **EWY** (Korea) flipped to net in: -$242.9M -> +$332.9M, +1.62% today.
+- **XRT** (Retail) flipped to net out: +$135.6M -> -$288.3M, -1.34% today.
+- **MSTR** (Strategy (MSTR)) flipped to net out: +$132.5M -> -$288.1M, -1.98% today.
 
 ## 2. Rotation map
 
-| Sector              |     1D |     5D |     20D |  Flow 1D |  Flow 5D | RVOL | vs SPY 5D | Quadrant |
-| ------------------- | -----: | -----: | ------: | -------: | -------: | ---: | --------: | -------- |
-| Comm. Services      | +2.58% | +2.71% | +10.93% | +$713.3M | +$941.8M | 1.0x |    -0.8pp | leading  |
-| Energy              | +2.32% | +2.09% |  -1.38% |  +$2.69B |  +$1.03B | 1.8x |    -1.4pp | leading  |
-| Cons. Discretionary | +2.00% | +2.08% |  +1.54% |  +$1.06B |  +$1.25B | 1.5x |    -1.4pp | leading  |
-| Technology          | +1.69% | +7.82% |  +4.72% |  +$1.34B |  +$4.19B | 1.1x |    +4.3pp | leading  |
-| Industrials         | +1.43% | +1.50% |  +2.86% | +$937.8M | +$772.2M | 1.2x |    -2.0pp | leading  |
-| Cons. Staples       | +1.27% | -0.16% |  -0.80% | +$971.9M | -$276.1M | 1.3x |    -3.6pp | lagging  |
-| Financials          | +1.22% | +1.10% |  -1.21% |  +$1.21B |  -$1.25B | 1.2x |    -2.4pp | fading   |
-| Materials           | +1.01% | -1.81% |  -0.93% | +$239.0M | -$540.4M | 1.2x |    -5.3pp | lagging  |
-| Utilities           | +0.59% | +2.77% |  -0.09% | +$255.0M |  +$1.19B | 1.0x |    -0.7pp | leading  |
-| Real Estate         | +0.20% | +1.68% |  +3.31% |  +$14.3M | +$318.3M | 1.6x |    -1.8pp | leading  |
-| Health Care         | +0.14% | -0.79% |  +0.33% | +$127.0M |  -$1.38B | 1.2x |    -4.3pp | lagging  |
+| Sector              |     1D |      5D |     20D |  Flow 1D |  Flow 5D | RVOL | vs SPY 5D | Quadrant |
+| ------------------- | -----: | ------: | ------: | -------: | -------: | ---: | --------: | -------- |
+| Energy              | +1.51% |  +4.59% |  +0.73% | +$667.3M |  +$2.55B | 1.1x |    -0.6pp | leading  |
+| Comm. Services      | +1.42% |  +6.21% | +15.57% |  +$24.7M |  +$1.56B | 1.6x |    +1.0pp | leading  |
+| Industrials         | +0.79% |  +3.18% |  +6.99% | +$230.0M |  +$1.59B | 0.8x |    -2.0pp | leading  |
+| Materials           | +0.60% |  +0.31% |  +1.89% |   -$9.5M | -$144.8M | 0.7x |    -4.9pp | fading   |
+| Utilities           | +0.52% |  +2.47% |  +1.18% |  -$22.1M | +$906.1M | 0.6x |    -2.8pp | leading  |
+| Financials          | +0.46% |  +2.80% |  +1.09% |  +$69.3M | +$670.5M | 0.9x |    -2.4pp | leading  |
+| Health Care         | +0.41% |  +0.21% |  +0.87% |   +$9.6M | -$783.8M | 0.8x |    -5.0pp | fading   |
+| Technology          | +0.34% | +10.22% | +13.31% |  +$63.3M |  +$5.32B | 0.8x |    +5.0pp | leading  |
+| Real Estate         | +0.15% |  +1.90% |  +4.49% |  -$71.6M | +$259.0M | 0.9x |    -3.3pp | leading  |
+| Cons. Discretionary | +0.12% |  +2.06% |  +4.76% |  -$39.2M |  +$1.18B | 0.8x |    -3.2pp | leading  |
+| Cons. Staples       | -1.12% |  -1.02% |  -2.56% |  -$1.02B |  -$1.13B | 0.9x |    -6.2pp | lagging  |
 
-- **Leading** (price and flow up): Comm. Services, Energy, Cons. Discretionary
+- **Leading** (price and flow up): Energy, Comm. Services, Industrials
 - **Accumulating** (flow up, price still down): none
-- **Lagging** (both down): Cons. Staples, Materials, Health Care
+- **Lagging** (both down): Cons. Staples
 
 ## 3. Who is driving the tape
 
@@ -111,102 +110,93 @@ Share of the session's dollar-weighted movement: each name's slice of traded dol
 
 | Ticker | Name           |     1D | Traded $ share | Share of move | Flow (est) | RVOL |
 | ------ | -------------- | -----: | -------------: | ------------: | ---------: | ---: |
-| MU     | Micron         | -6.22% |           9.5% |         25.8% |    -$6.07B | 1.9x |
-| AAPL   | Apple          | +2.75% |           8.3% |         10.0% |   +$45.23B | 3.6x |
-| NVDA   | NVIDIA         | +2.50% |           8.9% |          9.8% |   +$22.45B | 1.4x |
-| SPY    | S&P 500        | +1.48% |          12.4% |          8.0% |   +$46.94B | 1.7x |
-| TSLA   | Tesla          | +4.60% |           3.8% |          7.6% |   +$21.93B | 1.9x |
-| MSFT   | Microsoft      | +2.95% |           4.7% |          6.2% |   +$21.56B | 2.2x |
-| QQQ    | Nasdaq 100     | +1.57% |           7.3% |          5.0% |   +$29.59B | 1.3x |
-| AMZN   | Amazon         | +1.91% |           4.0% |          3.3% |   +$11.41B | 2.5x |
-| PLTR   | Palantir       | +4.86% |           1.4% |          3.1% |    +$7.15B | 2.6x |
-| AVGO   | Broadcom       | +0.51% |           6.6% |          1.5% |    +$3.00B | 3.6x |
-| AMD    | AMD            | +1.12% |           3.0% |          1.5% |    +$2.77B | 1.4x |
-| META   | Meta Platforms | +1.23% |           2.3% |          1.3% |    +$2.84B | 1.4x |
+| GOOGL  | Alphabet       | +2.72% |           3.6% |         10.2% |    +$1.96B | 1.2x |
+| AVGO   | Broadcom       | +2.42% |           3.8% |          9.7% |    +$4.41B | 1.0x |
+| AMZN   | Amazon         | +1.98% |           3.7% |          7.6% |    +$7.04B | 1.2x |
+| SPY    | S&P 500        | +0.56% |          12.0% |          7.1% |    +$7.65B | 0.8x |
+| MSFT   | Microsoft      | +1.46% |           4.3% |          6.6% |   +$345.1M | 1.0x |
+| MU     | Micron         | -0.79% |           7.5% |          6.2% |   -$721.9M | 0.7x |
+| AAPL   | Apple          | +1.26% |           4.3% |          5.7% |    +$7.59B | 1.0x |
+| AMD    | AMD            | -1.54% |           3.3% |          5.3% |    -$1.16B | 0.8x |
+| META   | Meta Platforms | +1.41% |           3.3% |          4.9% |   +$287.4M | 1.0x |
+| VST    | Vistra         | +6.46% |           0.4% |          2.9% |    +$1.06B | 2.1x |
+| NFLX   | Netflix        | +2.50% |           1.0% |          2.5% |    +$2.02B | 1.2x |
+| PLTR   | Palantir       | +1.36% |           1.4% |          2.1% |   +$574.2M | 1.3x |
 
-- **MU** - 25.8% of today's dollar-weighted movement (down), -6.22% on -$6.07B estimated flow.
-- **AAPL** - 10.0% of today's dollar-weighted movement (up), +2.75% on +$45.23B estimated flow.
-- **NVDA** - 9.8% of today's dollar-weighted movement (up), +2.50% on +$22.45B estimated flow.
-- **SPY** - 8.0% of today's dollar-weighted movement (up), +1.48% on +$46.94B estimated flow.
-- **TSLA** - 7.6% of today's dollar-weighted movement (up), +4.60% on +$21.93B estimated flow.
+- **GOOGL** - 10.2% of today's dollar-weighted movement (up), +2.72% on +$1.96B estimated flow.
+- **AVGO** - 9.7% of today's dollar-weighted movement (up), +2.42% on +$4.41B estimated flow.
+- **AMZN** - 7.6% of today's dollar-weighted movement (up), +1.98% on +$7.04B estimated flow.
+- **SPY** - 7.1% of today's dollar-weighted movement (up), +0.56% on +$7.65B estimated flow.
+- **MSFT** - 6.6% of today's dollar-weighted movement (up), +1.46% on +$345.14M estimated flow.
 
 ## 4. Key technologies and themes
 
-| Stack                 |      1D |      5D | Flow (est) | Leader       | Laggard     | Breadth |
-| --------------------- | ------: | ------: | ---------: | ------------ | ----------- | ------: |
-| AI compute & semis    |  +0.25% | +12.74% |   +$25.21B | ASML +2.74%  | MU -6.22%   |  75% up |
-| Software & cloud      |  +1.68% |  +6.47% |   +$23.28B | SKYY +3.23%  | CRM -0.99%  |  83% up |
-| Consumer              |  +1.68% |  +0.47% |   +$19.50B | COST +2.09%  | XRT +1.34%  | 100% up |
-| AI power & grid       |  +4.69% | +12.10% |    +$2.56B | SMR +15.67%  | URA +0.66%  | 100% up |
-| Quantum               | +10.16% | +21.45% |    +$1.99B | RGTI +17.42% | QTUM +1.95% | 100% up |
-| Crypto rails          |  +2.25% |  +3.07% |   +$672.3M | MARA +7.23%  | MSTR +0.60% | 100% up |
-| China tech            |  +0.35% |  -1.72% |   +$190.6M | FXI +0.56%   | KWEB +0.14% | 100% up |
-| Defense               |  +2.45% |  +0.02% |   +$179.7M | ITA +2.45%   | -           | 100% up |
-| Cybersecurity         |  +4.88% | +10.15% |   +$135.4M | HACK +4.88%  | -           | 100% up |
-| Robotics & automation |  +0.32% |  +4.86% |     +$2.9M | BOTZ +0.32%  | -           | 100% up |
-| Energy transition     |  -0.25% |  +3.01% |     -$8.7M | TAN +0.44%   | COPX -0.65% |  25% up |
-| Biotech               |  -1.03% |  -1.50% |    -$1.39B | LLY -0.75%   | XBI -1.30%  |   0% up |
+| Stack                 |     1D |      5D | Flow (est) | Leader      | Laggard     | Breadth |
+| --------------------- | -----: | ------: | ---------: | ----------- | ----------- | ------: |
+| Consumer              | -0.11% |  +1.06% |    +$6.21B | AMZN +1.98% | XRT -1.34%  |  25% up |
+| AI compute & semis    | -0.06% | +15.65% |    +$2.57B | AVGO +2.42% | ASML -1.80% |  50% up |
+| AI power & grid       | +0.87% | +11.45% |    +$1.35B | VST +6.46%  | SMR -2.90%  |  43% up |
+| Crypto rails          | -0.80% |  +4.68% |   +$352.4M | COIN +3.37% | MARA -9.33% |  60% up |
+| China tech            | +1.32% |  +1.08% |   +$223.3M | KWEB +1.70% | FXI +0.95%  | 100% up |
+| Defense               | +1.94% |  +2.78% |   +$103.5M | ITA +1.94%  | -           | 100% up |
+| Robotics & automation | +1.80% |  +7.55% |    +$63.3M | BOTZ +1.80% | -           | 100% up |
+| Cybersecurity         | +0.98% | +12.31% |    +$35.6M | HACK +0.98% | -           | 100% up |
+| Energy transition     | +0.29% |  +4.18% |    +$13.1M | LIT +1.11%  | COPX -0.18% |  50% up |
+| Biotech               | -0.12% |  -1.08% |    -$87.6M | LLY -0.04%  | XBI -0.20%  |   0% up |
+| Software & cloud      | +0.04% |  +7.23% |   -$222.1M | MSFT +1.46% | CRM -1.47%  |  67% up |
+| Quantum               | -1.80% | +21.82% |   -$226.2M | QTUM -0.82% | RGTI -3.26% |   0% up |
 
-- **AI compute & semis** - +0.25% today, +12.74% over 5 sessions, +$25.21B estimated flow. _SMH, NVDA, AVGO, TSM_
-- **Software & cloud** - +1.68% today, +6.47% over 5 sessions, +$23.28B estimated flow. _IGV, SKYY, MSFT, ORCL_
-- **Consumer** - +1.68% today, +0.47% over 5 sessions, +$19.50B estimated flow. _XRT, AMZN, WMT, COST_
-- **AI power & grid** - +4.69% today, +12.10% over 5 sessions, +$2.56B estimated flow. _GRID, NLR, URA, VST_
-- **Quantum** - +10.16% today, +21.45% over 5 sessions, +$1.99B estimated flow. _QTUM, IONQ, RGTI_
+- **Consumer** - -0.11% today, +1.06% over 5 sessions, +$6.21B estimated flow. _XRT, AMZN, WMT, COST_
+- **AI compute & semis** - -0.06% today, +15.65% over 5 sessions, +$2.57B estimated flow. _SMH, NVDA, AVGO, TSM_
+- **AI power & grid** - +0.87% today, +11.45% over 5 sessions, +$1.35B estimated flow. _GRID, NLR, URA, VST_
+- **Crypto rails** - -0.80% today, +4.68% over 5 sessions, +$352.45M estimated flow. _COIN, MSTR, HOOD, MARA_
+- **China tech** - +1.32% today, +1.08% over 5 sessions, +$223.34M estimated flow. _KWEB, FXI_
 
 ## 5. Cross-asset check
 
-| Instrument        | Level        |      1D |      1W |      1M |
-| ----------------- | ------------ | ------: | ------: | ------: |
-| US 10Y yield      | 4.98% (+1bp) |    +1bp |   +10bp |    -7bp |
-| US 5Y yield       | 4.82% (+1bp) |    +1bp |    +8bp |    -5bp |
-| US 30Y yield      | 5.37% (+1bp) |    +1bp |   +10bp |    -3bp |
-| US 13W bill       | 4.29% (+1bp) |    +1bp |    +4bp |   +14bp |
-| US dollar index   | 106.29       |  +0.23% |  +0.74% |  +2.30% |
-| VIX volatility    | 17.39        | -14.67% | -25.20% | -51.55% |
-| Gold futures      | 3,678        |  -1.52% |  -1.76% |  -0.21% |
-| WTI crude         | 81.25        |  -0.32% |  +5.25% |  -2.36% |
-| Copper futures    | 5.38         |  -0.53% |  -0.11% |  -4.30% |
-| 20Y+ Treasuries   | 80.34        |  +0.11% |  -1.36% |  +0.80% |
-| 7-10Y Treasuries  | 90.95        |  +0.13% |  -0.49% |  +0.85% |
-| High-yield credit | 76.04        |  +0.27% |  +0.45% |  +0.43% |
-| IG credit         | 103.20       |  +0.20% |  -0.12% |  +0.99% |
+| Instrument        | Level        |     1D |      1W |      1M |
+| ----------------- | ------------ | -----: | ------: | ------: |
+| US 10Y yield      | 5.01% (+3bp) |   +3bp |   +15bp |   +10bp |
+| US 5Y yield       | 4.85% (+4bp) |   +4bp |   +15bp |   +15bp |
+| US 30Y yield      | 5.40% (+3bp) |   +3bp |   +16bp |   +10bp |
+| US 13W bill       | 4.30% (+1bp) |   +1bp |    +4bp |   +18bp |
+| US dollar index   | 106.09       | -0.07% |  +0.35% |  +1.70% |
+| VIX volatility    | 17.47        | +2.76% | -31.22% | -33.73% |
+| Gold futures      | 3,611        | -0.68% |  -3.40% |  -1.10% |
+| WTI crude         | 81.83        | -0.13% |  +7.56% |  +2.07% |
+| Copper futures    | 5.45         | +0.66% |  +3.98% |  -3.11% |
+| 20Y+ Treasuries   | 79.98        | -0.45% |  -2.47% |  -1.01% |
+| 7-10Y Treasuries  | 90.72        | -0.25% |  -1.06% |  -0.32% |
+| High-yield credit | 76.16        | +0.16% |  +0.63% |  +0.85% |
+| IG credit         | 102.97       | -0.22% |  -0.55% |  +0.17% |
 
-| Crypto   |   Level |     1D |      1W |      1M | Flow (est) |
-| -------- | ------: | -----: | ------: | ------: | ---------: |
-| Bitcoin  | $47,068 | +2.99% |  +3.00% | -21.50% |   +$14.00B |
-| Ethereum |  $1,565 | +3.30% | +13.11% |  -5.43% |    +$6.88B |
-| Solana   |     $60 | +4.28% |  +7.83% | -15.68% |    +$2.57B |
+| Crypto   |   Level |     1D |     1W |      1M | Flow (est) |
+| -------- | ------: | -----: | -----: | ------: | ---------: |
+| Bitcoin  | $45,314 | +0.73% | +1.21% | -23.02% |    +$1.78B |
+| Ethereum |  $1,462 | -1.59% | +1.87% | -11.12% |    -$1.82B |
+| Solana   |     $57 | -1.25% | +2.31% | -18.69% |   -$260.5M |
 
 ## 6. Unusual activity
 
 Moves of 2%+ on at least 1.2x normal volume.
 
-| Ticker | Name            |      1D | RVOL | Flow (est) |      5D |     20D |
-| ------ | --------------- | ------: | ---: | ---------: | ------: | ------: |
-| RGTI   | Rigetti         | +17.42% | 2.6x |   +$466.6M | +28.63% | +63.90% |
-| SMR    | NuScale Power   | +15.67% | 2.2x |   +$186.3M | +13.14% | -18.64% |
-| NNE    | Nano Nuclear    | +14.20% | 2.4x |    +$45.5M | +16.18% | -19.36% |
-| IONQ   | IonQ            | +11.10% | 2.3x |    +$1.50B | +26.62% | +61.69% |
-| OKLO   | Oklo            |  +8.26% | 2.2x |   +$353.2M | +20.74% |  +5.04% |
-| MU     | Micron          |  -6.22% | 1.9x |    -$6.07B |  +6.56% | +16.79% |
-| HACK   | Cybersecurity   |  +4.88% | 1.9x |   +$135.4M | +10.15% | +23.14% |
-| PLTR   | Palantir        |  +4.86% | 2.6x |    +$7.15B | +13.58% | +32.91% |
-| TSLA   | Tesla           |  +4.60% | 1.9x |   +$21.93B | +12.65% |  +5.05% |
-| SKYY   | Cloud computing |  +3.23% | 1.9x |    +$42.2M |  +9.80% | +11.49% |
-| VST    | Vistra          |  +3.22% | 1.7x |   +$771.4M | +11.49% | +12.65% |
-| IGV    | Software        |  +3.19% | 1.7x |    +$1.22B |  +7.56% |  +8.67% |
-| MSFT   | Microsoft       |  +2.95% | 2.2x |   +$21.56B |  +2.78% |  -9.26% |
-| XOM    | Exxon Mobil     |  +2.78% | 2.9x |    +$5.36B |  +1.16% |  -2.91% |
+| Ticker | Name          |     1D | RVOL | Flow (est) |      5D |     20D |
+| ------ | ------------- | -----: | ---: | ---------: | ------: | ------: |
+| VST    | Vistra        | +6.46% | 2.1x |    +$1.06B | +16.69% | +29.20% |
+| RGTI   | Rigetti       | -3.26% | 1.4x |    -$88.9M | +28.06% | +78.49% |
+| NNE    | Nano Nuclear  | -3.11% | 1.6x |     -$9.7M | +11.93% | -14.40% |
+| SMR    | NuScale Power | -2.90% | 1.6x |    -$37.5M |  +8.27% | -10.42% |
+| NFLX   | Netflix       | +2.50% | 1.2x |    +$2.02B |  +6.16% | +11.18% |
 
 ## 7. Risks and tomorrow's watchlist
 
 **On the radar**
 
-- **RGTI** - +17.42% on 2.6x volume, +$466.61M flow.
-- **SMR** - +15.67% on 2.2x volume, +$186.29M flow.
-- **NNE** - +14.20% on 2.4x volume, +$45.48M flow.
-- **IONQ** - +11.10% on 2.3x volume, +$1.50B flow.
-- **OKLO** - +8.26% on 2.2x volume, +$353.22M flow.
+- **VST** - +6.46% on 2.1x volume, +$1.06B flow.
+- **RGTI** - -3.26% on 1.4x volume, -$88.91M flow.
+- **NNE** - -3.11% on 1.6x volume, -$9.74M flow.
+- **SMR** - -2.90% on 1.6x volume, -$37.48M flow.
+- **NFLX** - +2.50% on 1.2x volume, +$2.02B flow.
 
 **What could flip this**
 
