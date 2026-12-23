@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-22T08:32:31+00:00",
+ "generated_at": "2026-12-23T08:24:15+00:00",
  "session_date": "2026-12-21",
  "brief": {
   "regime": "risk-on",
-  "headline": "Largest estimated inflow: SPY (S&P 500) at +$7.65B on 0.8x volume, +0.56%.",
+  "headline": "Largest estimated inflow: SPY (S&P 500) at +$7.66B on 0.8x volume, +0.56%.",
   "tldr": [
-   "Largest estimated inflow: SPY (S&P 500) at +$7.65B on 0.8x volume, +0.56%.",
+   "Largest estimated inflow: SPY (S&P 500) at +$7.66B on 0.8x volume, +0.56%.",
    "Largest estimated outflow: AMD (AMD) at -$1.16B, -1.54%.",
    "Breadth 67.4% advancing across 89 equity instruments; 62.9% above their 20-day average.",
-   "Risk appetite reads risk-on at 71.8/100."
+   "Risk appetite reads risk-on at 71.4/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
     "theme": "SPY",
-    "evidence": "+$7.65B estimated net flow, +0.56%, 0.8x relative volume.",
+    "evidence": "+$7.66B estimated net flow, +0.56%, 0.8x relative volume.",
     "vehicles": [
      "SPY"
     ]
@@ -22,7 +22,7 @@
    {
     "direction": "in",
     "theme": "AAPL",
-    "evidence": "+$7.59B estimated net flow, +1.26%, 1.0x relative volume.",
+    "evidence": "+$7.66B estimated net flow, +1.26%, 1.0x relative volume.",
     "vehicles": [
      "AAPL"
     ]
@@ -30,7 +30,7 @@
    {
     "direction": "in",
     "theme": "AMZN",
-    "evidence": "+$7.04B estimated net flow, +1.98%, 1.2x relative volume.",
+    "evidence": "+$7.15B estimated net flow, +1.98%, 1.2x relative volume.",
     "vehicles": [
      "AMZN"
     ]
@@ -63,29 +63,29 @@
   "who_is_driving": [
    {
     "name": "GOOGL",
-    "why": "10.2% of today's dollar-weighted movement (up), +2.72% on +$1.96B estimated flow."
+    "why": "10.2% of today's dollar-weighted movement (up), +2.72% on +$1.97B estimated flow."
    },
    {
     "name": "AVGO",
-    "why": "9.7% of today's dollar-weighted movement (up), +2.42% on +$4.41B estimated flow."
+    "why": "9.6% of today's dollar-weighted movement (up), +2.42% on +$4.42B estimated flow."
    },
    {
     "name": "AMZN",
-    "why": "7.6% of today's dollar-weighted movement (up), +1.98% on +$7.04B estimated flow."
+    "why": "7.7% of today's dollar-weighted movement (up), +1.98% on +$7.15B estimated flow."
    },
    {
     "name": "SPY",
-    "why": "7.1% of today's dollar-weighted movement (up), +0.56% on +$7.65B estimated flow."
+    "why": "7.0% of today's dollar-weighted movement (up), +0.56% on +$7.66B estimated flow."
    },
    {
     "name": "MSFT",
-    "why": "6.6% of today's dollar-weighted movement (up), +1.46% on +$345.14M estimated flow."
+    "why": "6.5% of today's dollar-weighted movement (up), +1.46% on +$345.80M estimated flow."
    }
   ],
   "key_tech": [
    {
     "tech": "Consumer",
-    "signal": "-0.11% today, +1.06% over 5 sessions, +$6.21B estimated flow.",
+    "signal": "-0.11% today, +1.06% over 5 sessions, +$6.32B estimated flow.",
     "tickers": [
      "XRT",
      "AMZN",
@@ -95,7 +95,7 @@
    },
    {
     "tech": "AI compute & semis",
-    "signal": "-0.06% today, +15.65% over 5 sessions, +$2.57B estimated flow.",
+    "signal": "-0.06% today, +15.65% over 5 sessions, +$2.55B estimated flow.",
     "tickers": [
      "SMH",
      "NVDA",
@@ -105,7 +105,7 @@
    },
    {
     "tech": "AI power & grid",
-    "signal": "+0.87% today, +11.45% over 5 sessions, +$1.35B estimated flow.",
+    "signal": "+0.87% today, +11.45% over 5 sessions, +$1.37B estimated flow.",
     "tickers": [
      "GRID",
      "NLR",
@@ -115,7 +115,7 @@
    },
    {
     "tech": "Crypto rails",
-    "signal": "-0.80% today, +4.68% over 5 sessions, +$352.45M estimated flow.",
+    "signal": "-0.80% today, +4.68% over 5 sessions, +$353.72M estimated flow.",
     "tickers": [
      "COIN",
      "MSTR",
@@ -139,7 +139,7 @@
    },
    {
     "ticker": "RGTI",
-    "note": "-3.26% on 1.4x volume, -$88.91M flow."
+    "note": "-3.26% on 1.4x volume, -$89.10M flow."
    },
    {
     "ticker": "NNE",
@@ -147,11 +147,11 @@
    },
    {
     "ticker": "SMR",
-    "note": "-2.90% on 1.6x volume, -$37.48M flow."
+    "note": "-2.90% on 1.6x volume, -$37.54M flow."
    },
    {
     "ticker": "NFLX",
-    "note": "+2.50% on 1.2x volume, +$2.02B flow."
+    "note": "+2.50% on 1.2x volume, +$2.03B flow."
    }
   ],
   "risks": [
@@ -166,14 +166,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-22T08:32:31+00:00",
+  "started": "2026-12-23T08:24:15+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
   "session_date": "2026-12-21",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-12-22 03:32",
+  "market_now": "2026-12-23 03:24",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
