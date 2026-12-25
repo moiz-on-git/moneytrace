@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T08:22:36+00:00",
- "latest": "2026-12-23",
+ "updated_at": "2026-12-25T08:39:24+00:00",
+ "latest": "2026-12-24",
  "sessions": [
+  {
+   "date": "2026-12-24",
+   "headline": "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",
+   "regime": "risk-on",
+   "regime_score": 67.0,
+   "spy": 0.007884,
+   "pct_up": 83.1
+  },
   {
    "date": "2026-12-23",
    "headline": "Largest estimated inflow: NVDA (NVIDIA) at +$20.49B on 0.8x volume, +4.36%.",
