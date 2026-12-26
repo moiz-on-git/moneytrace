@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T08:39:24+00:00",
+ "updated_at": "2026-12-26T08:14:23+00:00",
  "latest": "2026-12-24",
  "sessions": [
   {
    "date": "2026-12-24",
    "headline": "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",
    "regime": "risk-on",
-   "regime_score": 67.0,
+   "regime_score": 67.1,
    "spy": 0.007884,
    "pct_up": 83.1
   },

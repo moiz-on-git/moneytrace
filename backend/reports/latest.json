@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:39:24+00:00",
+ "generated_at": "2026-12-26T08:14:23+00:00",
  "session_date": "2026-12-24",
  "brief": {
   "regime": "risk-on",
@@ -8,7 +8,7 @@
    "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",
    "Largest estimated outflow: MU (Micron) at -$1.88B, -1.41%.",
    "Breadth 83.1% advancing across 89 equity instruments; 75.3% above their 20-day average.",
-   "Risk appetite reads risk-on at 67.0/100."
+   "Risk appetite reads risk-on at 67.1/100."
   ],
   "where_money_moved": [
    {
@@ -143,14 +143,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-25T08:39:24+00:00",
+  "started": "2026-12-26T08:14:23+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
   "session_date": "2026-12-24",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-12-25 03:39",
+  "market_now": "2026-12-26 03:14",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

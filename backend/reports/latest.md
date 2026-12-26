@@ -1,6 +1,6 @@
 # Money Trace - 2026-12-24
 
-**Session:** prior session (America/New_York) | **Generated:** 2026-12-25T08:39:24+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
+**Session:** prior session (America/New_York) | **Generated:** 2026-12-26T08:14:23+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
 
 > **Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.**
 
@@ -8,7 +8,7 @@
 Risk appetite [#############-------] 67/100  RISK-ON
 Breadth       83.1% advancing (74 up / 15 down)  |  75.3% above 20d MA  |  median +0.72%
 Tape          SPY +0.79%  QQQ +0.53%  IWM +0.49%  RSP +0.83%
-Crypto        BTC +1.25%  |  VIX 14.82
+Crypto        BTC -1.30%  |  VIX 14.82
 ```
 
 **The short version**
@@ -16,7 +16,7 @@ Crypto        BTC +1.25%  |  VIX 14.82
 - Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.
 - Largest estimated outflow: MU (Micron) at -$1.88B, -1.41%.
 - Breadth 83.1% advancing across 89 equity instruments; 75.3% above their 20-day average.
-- Risk appetite reads risk-on at 67.0/100.
+- Risk appetite reads risk-on at 67.1/100.
 
 ## 1. Where the money moved
 
@@ -65,25 +65,25 @@ Crypto        BTC +1.25%  |  VIX 14.82
 
 **Money that keeps moving the same way**
 
-| Ticker  | Name         | Streak | Cumulative flow | 5D move |
-| ------- | ------------ | ------ | --------------: | ------: |
-| SPY     | S&P 500      | 6d in  |       +$154.11B |  +3.27% |
-| NVDA    | NVIDIA       | 6d in  |       +$111.32B |  +2.95% |
-| QQQ     | Nasdaq 100   | 6d in  |       +$102.12B |  +2.19% |
-| AAPL    | Apple        | 5d in  |        +$61.22B |  +5.15% |
-| MSFT    | Microsoft    | 6d in  |        +$35.68B |  +6.25% |
-| AMZN    | Amazon       | 5d in  |        +$29.84B |  +5.70% |
-| BTC-USD | Bitcoin      | 2d in  |        +$16.58B |  +7.32% |
-| IWM     | Russell 2000 | 6d in  |        +$15.45B |  +1.19% |
+| Ticker | Name         | Streak | Cumulative flow | 5D move |
+| ------ | ------------ | ------ | --------------: | ------: |
+| SPY    | S&P 500      | 6d in  |       +$154.11B |  +3.27% |
+| NVDA   | NVIDIA       | 6d in  |       +$111.32B |  +2.95% |
+| QQQ    | Nasdaq 100   | 6d in  |       +$102.12B |  +2.19% |
+| AAPL   | Apple        | 5d in  |        +$61.22B |  +5.15% |
+| MSFT   | Microsoft    | 6d in  |        +$35.68B |  +6.25% |
+| AMZN   | Amazon       | 5d in  |        +$29.84B |  +5.70% |
+| IWM    | Russell 2000 | 6d in  |        +$15.45B |  +1.19% |
+| PLTR   | Palantir     | 7d in  |        +$14.04B |  +6.86% |
 
 **Flow reversals vs the prior session**
 
 - **MSTR** (Strategy (MSTR)) flipped to net in: -$3.5M -> +$2.00B, +7.31% today.
 - **GOOGL** (Alphabet) flipped to net in: -$82.1M -> +$1.30B, +1.21% today.
+- **SOL-USD** (Solana) flipped to net out: +$850.4M -> -$756.5M, -2.35% today.
 - **META** (Meta Platforms) flipped to net in: -$203.9M -> +$540.5M, +0.91% today.
 - **TLT** (20Y+ Treasuries) flipped to net out: +$17.7M -> -$429.3M, -0.28% today.
 - **CRM** (Salesforce) flipped to net in: -$102.8M -> +$282.5M, +1.87% today.
-- **ORCL** (Oracle) flipped to net in: -$13.4M -> +$264.8M, +1.88% today.
 
 ## 2. Rotation map
 
@@ -171,11 +171,11 @@ Share of the session's dollar-weighted movement: each name's slice of traded dol
 | High-yield credit | 76.37        | +0.22% |  +0.70% |  +0.88% |
 | IG credit         | 103.04       | +0.01% |  +0.05% |  -0.34% |
 
-| Crypto   |   Level |     1D |     1W |      1M | Flow (est) |
-| -------- | ------: | -----: | -----: | ------: | ---------: |
-| Bitcoin  | $49,802 | +1.25% | +7.32% | +15.77% |    +$6.64B |
-| Ethereum |  $1,584 | +1.51% | +2.82% | +19.25% |    +$3.42B |
-| Solana   |     $62 | +0.80% | +3.88% |  +9.21% |   +$356.1M |
+| Crypto   |   Level |     1D |     1W |     1M | Flow (est) |
+| -------- | ------: | -----: | -----: | -----: | ---------: |
+| Bitcoin  | $49,209 | -1.30% | +9.39% | +6.03% |    -$4.32B |
+| Ethereum |  $1,568 | -1.24% | +5.55% | +9.56% |    -$1.21B |
+| Solana   |     $60 | -2.35% | +3.30% | -2.17% |   -$756.5M |
 
 ## 7. Risks and tomorrow's watchlist
 
