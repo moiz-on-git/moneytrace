@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-26T08:14:23+00:00",
- "latest": "2026-12-24",
+ "updated_at": "2026-12-29T09:10:50+00:00",
+ "latest": "2026-12-28",
  "sessions": [
+  {
+   "date": "2026-12-28",
+   "headline": "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
+   "regime": "mixed",
+   "regime_score": 57.1,
+   "spy": -0.002229,
+   "pct_up": 23.6
+  },
   {
    "date": "2026-12-24",
    "headline": "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",

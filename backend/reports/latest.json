@@ -1,132 +1,128 @@
 {
- "generated_at": "2026-12-26T08:14:23+00:00",
- "session_date": "2026-12-24",
+ "generated_at": "2026-12-29T09:10:50+00:00",
+ "session_date": "2026-12-28",
  "brief": {
-  "regime": "risk-on",
-  "headline": "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",
+  "regime": "mixed",
+  "headline": "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
   "tldr": [
-   "Largest estimated inflow: SPY (S&P 500) at +$9.76B on 0.6x volume, +0.79%.",
-   "Largest estimated outflow: MU (Micron) at -$1.88B, -1.41%.",
-   "Breadth 83.1% advancing across 89 equity instruments; 75.3% above their 20-day average.",
-   "Risk appetite reads risk-on at 67.1/100."
+   "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
+   "Largest estimated outflow: TSLA (Tesla) at -$2.09B, -1.95%.",
+   "Breadth 23.6% advancing across 89 equity instruments; 71.9% above their 20-day average.",
+   "Risk appetite reads mixed at 57.1/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "SPY",
-    "evidence": "+$9.76B estimated net flow, +0.79%, 0.6x relative volume.",
+    "theme": "AVGO",
+    "evidence": "+$2.10B estimated net flow, +1.44%, 0.6x relative volume.",
     "vehicles": [
-     "SPY"
+     "AVGO"
     ]
    },
    {
     "direction": "in",
+    "theme": "ASML",
+    "evidence": "+$2.01B estimated net flow, +4.28%, 1.0x relative volume.",
+    "vehicles": [
+     "ASML"
+    ]
+   },
+   {
+    "direction": "in",
+    "theme": "INTC",
+    "evidence": "+$1.67B estimated net flow, +2.40%, 0.8x relative volume.",
+    "vehicles": [
+     "INTC"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "TSLA",
+    "evidence": "-$2.09B estimated net flow, -1.95%, 0.8x relative volume.",
+    "vehicles": [
+     "TSLA"
+    ]
+   },
+   {
+    "direction": "out",
     "theme": "AAPL",
-    "evidence": "+$2.16B estimated net flow, +0.95%, 0.3x relative volume.",
+    "evidence": "-$1.90B estimated net flow, -0.55%, 0.6x relative volume.",
     "vehicles": [
      "AAPL"
     ]
    },
    {
-    "direction": "in",
-    "theme": "MSTR",
-    "evidence": "+$2.00B estimated net flow, +7.31%, 1.0x relative volume.",
-    "vehicles": [
-     "MSTR"
-    ]
-   },
-   {
     "direction": "out",
     "theme": "MU",
-    "evidence": "-$1.88B estimated net flow, -1.41%, 0.4x relative volume.",
+    "evidence": "-$1.12B estimated net flow, -1.81%, 0.7x relative volume.",
     "vehicles": [
      "MU"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "AMD",
-    "evidence": "-$744.80M estimated net flow, -1.34%, 0.4x relative volume.",
-    "vehicles": [
-     "AMD"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "INTC",
-    "evidence": "-$435.25M estimated net flow, -1.60%, 0.5x relative volume.",
-    "vehicles": [
-     "INTC"
     ]
    }
   ],
   "who_is_driving": [
    {
     "name": "MU",
-    "why": "12.6% of today's dollar-weighted movement (down), -1.41% on -$1.88B estimated flow."
+    "why": "19.8% of today's dollar-weighted movement (down), -1.81% on -$1.12B estimated flow."
    },
    {
-    "name": "MSTR",
-    "why": "12.5% of today's dollar-weighted movement (up), +7.31% on +$2.00B estimated flow."
+    "name": "TSLA",
+    "why": "10.0% of today's dollar-weighted movement (down), -1.95% on -$2.09B estimated flow."
    },
    {
-    "name": "SPY",
-    "why": "12.4% of today's dollar-weighted movement (up), +0.79% on +$9.76B estimated flow."
+    "name": "INTC",
+    "why": "6.0% of today's dollar-weighted movement (up), +2.40% on +$1.67B estimated flow."
    },
    {
-    "name": "NVDA",
-    "why": "9.1% of today's dollar-weighted movement (up), +0.72% on +$1.27B estimated flow."
+    "name": "ASML",
+    "why": "5.7% of today's dollar-weighted movement (up), +4.28% on +$2.01B estimated flow."
    },
    {
-    "name": "QQQ",
-    "why": "5.0% of today's dollar-weighted movement (up), +0.53% on +$1.43B estimated flow."
+    "name": "AVGO",
+    "why": "5.6% of today's dollar-weighted movement (up), +1.44% on +$2.10B estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "Crypto rails",
-    "signal": "+3.42% today, +7.69% over 5 sessions, +$2.42B estimated flow.",
+    "tech": "AI compute & semis",
+    "signal": "+0.81% today, -2.65% over 5 sessions, +$4.22B estimated flow.",
     "tickers": [
-     "COIN",
-     "MSTR",
-     "HOOD",
-     "MARA"
+     "SMH",
+     "NVDA",
+     "AVGO",
+     "TSM"
     ]
    },
    {
-    "tech": "Software & cloud",
-    "signal": "+1.60% today, +2.83% over 5 sessions, +$2.35B estimated flow.",
+    "tech": "Cybersecurity",
+    "signal": "+0.24% today, +2.77% over 5 sessions, +$6.48M estimated flow.",
     "tickers": [
-     "IGV",
-     "SKYY",
-     "MSFT",
-     "ORCL"
-    ]
-   },
-   {
-    "tech": "Consumer",
-    "signal": "+0.51% today, +3.29% over 5 sessions, +$1.48B estimated flow.",
-    "tickers": [
-     "XRT",
-     "AMZN",
-     "WMT",
-     "COST"
-    ]
-   },
-   {
-    "tech": "Biotech",
-    "signal": "+0.77% today, -0.12% over 5 sessions, +$849.43M estimated flow.",
-    "tickers": [
-     "XBI",
-     "LLY"
+     "HACK"
     ]
    },
    {
     "tech": "China tech",
-    "signal": "+0.73% today, +3.99% over 5 sessions, +$137.64M estimated flow.",
+    "signal": "-1.73% today, +1.84% over 5 sessions, +$0 estimated flow.",
     "tickers": [
      "KWEB",
      "FXI"
+    ]
+   },
+   {
+    "tech": "Robotics & automation",
+    "signal": "-1.32% today, +1.32% over 5 sessions, -$966.55K estimated flow.",
+    "tickers": [
+     "BOTZ"
+    ]
+   },
+   {
+    "tech": "Energy transition",
+    "signal": "-0.42% today, -0.44% over 5 sessions, -$4.08M estimated flow.",
+    "tickers": [
+     "TAN",
+     "ICLN",
+     "LIT",
+     "COPX"
     ]
    }
   ],
@@ -143,14 +139,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-26T08:14:23+00:00",
+  "started": "2026-12-29T09:10:50+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
-  "session_date": "2026-12-24",
+  "session_date": "2026-12-28",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-12-26 03:14",
+  "market_now": "2026-12-29 04:10",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
