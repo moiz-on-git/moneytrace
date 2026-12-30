@@ -1,132 +1,143 @@
 {
- "generated_at": "2026-12-29T09:10:50+00:00",
- "session_date": "2026-12-28",
+ "generated_at": "2026-12-30T09:01:22+00:00",
+ "session_date": "2026-12-29",
  "brief": {
   "regime": "mixed",
-  "headline": "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
+  "headline": "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",
   "tldr": [
-   "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
-   "Largest estimated outflow: TSLA (Tesla) at -$2.09B, -1.95%.",
-   "Breadth 23.6% advancing across 89 equity instruments; 71.9% above their 20-day average.",
-   "Risk appetite reads mixed at 57.1/100."
+   "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",
+   "Largest estimated outflow: MU (Micron) at -$11.24B, -4.54%.",
+   "Breadth 23.6% advancing across 89 equity instruments; 68.5% above their 20-day average.",
+   "Risk appetite reads mixed at 49.1/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "AVGO",
-    "evidence": "+$2.10B estimated net flow, +1.44%, 0.6x relative volume.",
+    "theme": "XLE",
+    "evidence": "+$1.15B estimated net flow, +1.30%, 1.2x relative volume.",
     "vehicles": [
-     "AVGO"
+     "XLE"
     ]
    },
    {
     "direction": "in",
-    "theme": "ASML",
-    "evidence": "+$2.01B estimated net flow, +4.28%, 1.0x relative volume.",
+    "theme": "XOM",
+    "evidence": "+$393.17M estimated net flow, +0.89%, 0.8x relative volume.",
     "vehicles": [
-     "ASML"
+     "XOM"
     ]
    },
    {
     "direction": "in",
-    "theme": "INTC",
-    "evidence": "+$1.67B estimated net flow, +2.40%, 0.8x relative volume.",
+    "theme": "IONQ",
+    "evidence": "+$379.27M estimated net flow, +8.39%, 2.8x relative volume.",
     "vehicles": [
-     "INTC"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "TSLA",
-    "evidence": "-$2.09B estimated net flow, -1.95%, 0.8x relative volume.",
-    "vehicles": [
-     "TSLA"
-    ]
-   },
-   {
-    "direction": "out",
-    "theme": "AAPL",
-    "evidence": "-$1.90B estimated net flow, -0.55%, 0.6x relative volume.",
-    "vehicles": [
-     "AAPL"
+     "IONQ"
     ]
    },
    {
     "direction": "out",
     "theme": "MU",
-    "evidence": "-$1.12B estimated net flow, -1.81%, 0.7x relative volume.",
+    "evidence": "-$11.24B estimated net flow, -4.54%, 0.8x relative volume.",
     "vehicles": [
      "MU"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "NVDA",
+    "evidence": "-$4.00B estimated net flow, -1.23%, 0.5x relative volume.",
+    "vehicles": [
+     "NVDA"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "QQQ",
+    "evidence": "-$3.55B estimated net flow, -0.58%, 0.6x relative volume.",
+    "vehicles": [
+     "QQQ"
     ]
    }
   ],
   "who_is_driving": [
    {
     "name": "MU",
-    "why": "19.8% of today's dollar-weighted movement (down), -1.81% on -$1.12B estimated flow."
+    "why": "37.7% of today's dollar-weighted movement (down), -4.54% on -$11.24B estimated flow."
    },
    {
-    "name": "TSLA",
-    "why": "10.0% of today's dollar-weighted movement (down), -1.95% on -$2.09B estimated flow."
+    "name": "NVDA",
+    "why": "9.4% of today's dollar-weighted movement (down), -1.23% on -$4.00B estimated flow."
    },
    {
-    "name": "INTC",
-    "why": "6.0% of today's dollar-weighted movement (up), +2.40% on +$1.67B estimated flow."
+    "name": "IONQ",
+    "why": "7.3% of today's dollar-weighted movement (up), +8.39% on +$379.27M estimated flow."
    },
    {
-    "name": "ASML",
-    "why": "5.7% of today's dollar-weighted movement (up), +4.28% on +$2.01B estimated flow."
+    "name": "GOOGL",
+    "why": "4.2% of today's dollar-weighted movement (down), -1.59% on -$3.07B estimated flow."
    },
    {
-    "name": "AVGO",
-    "why": "5.6% of today's dollar-weighted movement (up), +1.44% on +$2.10B estimated flow."
+    "name": "QQQ",
+    "why": "4.0% of today's dollar-weighted movement (down), -0.58% on -$3.55B estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "AI compute & semis",
-    "signal": "+0.81% today, -2.65% over 5 sessions, +$4.22B estimated flow.",
+    "tech": "Consumer",
+    "signal": "+0.12% today, +1.81% over 5 sessions, +$438.70M estimated flow.",
     "tickers": [
-     "SMH",
-     "NVDA",
-     "AVGO",
-     "TSM"
+     "XRT",
+     "AMZN",
+     "WMT",
+     "COST"
+    ]
+   },
+   {
+    "tech": "Quantum",
+    "signal": "+3.64% today, -11.18% over 5 sessions, +$396.22M estimated flow.",
+    "tickers": [
+     "QTUM",
+     "IONQ",
+     "RGTI"
+    ]
+   },
+   {
+    "tech": "Biotech",
+    "signal": "-0.03% today, +0.29% over 5 sessions, +$143.92M estimated flow.",
+    "tickers": [
+     "XBI",
+     "LLY"
+    ]
+   },
+   {
+    "tech": "AI power & grid",
+    "signal": "-0.62% today, -1.36% over 5 sessions, +$106.51M estimated flow.",
+    "tickers": [
+     "GRID",
+     "NLR",
+     "URA",
+     "VST"
     ]
    },
    {
     "tech": "Cybersecurity",
-    "signal": "+0.24% today, +2.77% over 5 sessions, +$6.48M estimated flow.",
+    "signal": "+1.85% today, +3.65% over 5 sessions, +$70.24M estimated flow.",
     "tickers": [
      "HACK"
     ]
-   },
-   {
-    "tech": "China tech",
-    "signal": "-1.73% today, +1.84% over 5 sessions, +$0 estimated flow.",
-    "tickers": [
-     "KWEB",
-     "FXI"
-    ]
-   },
-   {
-    "tech": "Robotics & automation",
-    "signal": "-1.32% today, +1.32% over 5 sessions, -$966.55K estimated flow.",
-    "tickers": [
-     "BOTZ"
-    ]
-   },
-   {
-    "tech": "Energy transition",
-    "signal": "-0.42% today, -0.44% over 5 sessions, -$4.08M estimated flow.",
-    "tickers": [
-     "TAN",
-     "ICLN",
-     "LIT",
-     "COPX"
-    ]
    }
   ],
-  "stocks": [],
+  "stocks": [
+   {
+    "ticker": "IONQ",
+    "note": "+8.39% on 2.8x volume, +$379.27M flow."
+   },
+   {
+    "ticker": "RGTI",
+    "note": "+3.23% on 1.5x volume, +$21.69M flow."
+   }
+  ],
   "risks": [
    "No breadth or regime red flags in today's data; the main risk is a single-name-driven tape."
   ],
@@ -139,14 +150,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-29T09:10:50+00:00",
+  "started": "2026-12-30T09:01:22+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
-  "session_date": "2026-12-28",
+  "session_date": "2026-12-29",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-12-29 04:10",
+  "market_now": "2026-12-30 04:01",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

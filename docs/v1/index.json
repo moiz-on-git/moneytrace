@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T09:10:50+00:00",
- "latest": "2026-12-28",
+ "updated_at": "2026-12-30T09:01:22+00:00",
+ "latest": "2026-12-29",
  "sessions": [
+  {
+   "date": "2026-12-29",
+   "headline": "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",
+   "regime": "mixed",
+   "regime_score": 49.1,
+   "spy": -0.003128,
+   "pct_up": 23.6
+  },
   {
    "date": "2026-12-28",
    "headline": "Largest estimated inflow: AVGO (Broadcom) at +$2.10B on 0.6x volume, +1.44%.",
