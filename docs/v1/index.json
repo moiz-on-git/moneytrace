@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-30T09:01:22+00:00",
- "latest": "2026-12-29",
+ "updated_at": "2026-12-31T08:59:51+00:00",
+ "latest": "2026-12-30",
  "sessions": [
+  {
+   "date": "2026-12-30",
+   "headline": "Largest estimated inflow: PLTR (Palantir) at +$1.68B on 1.4x volume, +2.11%.",
+   "regime": "mixed",
+   "regime_score": 46.7,
+   "spy": -0.009046,
+   "pct_up": 12.4
+  },
   {
    "date": "2026-12-29",
    "headline": "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",

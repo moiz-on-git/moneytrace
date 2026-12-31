@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-30T09:01:22+00:00",
- "session_date": "2026-12-29",
+ "generated_at": "2026-12-31T08:59:51+00:00",
+ "session_date": "2026-12-30",
  "brief": {
   "regime": "mixed",
-  "headline": "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",
+  "headline": "Largest estimated inflow: PLTR (Palantir) at +$1.68B on 1.4x volume, +2.11%.",
   "tldr": [
-   "Largest estimated inflow: XLE (Energy) at +$1.15B on 1.2x volume, +1.30%.",
-   "Largest estimated outflow: MU (Micron) at -$11.24B, -4.54%.",
-   "Breadth 23.6% advancing across 89 equity instruments; 68.5% above their 20-day average.",
-   "Risk appetite reads mixed at 49.1/100."
+   "Largest estimated inflow: PLTR (Palantir) at +$1.68B on 1.4x volume, +2.11%.",
+   "Largest estimated outflow: SPY (S&P 500) at -$16.12B, -0.90%.",
+   "Breadth 12.4% advancing across 89 equity instruments; 53.9% above their 20-day average.",
+   "Risk appetite reads mixed at 46.7/100."
   ],
   "where_money_moved": [
    {
     "direction": "in",
-    "theme": "XLE",
-    "evidence": "+$1.15B estimated net flow, +1.30%, 1.2x relative volume.",
+    "theme": "PLTR",
+    "evidence": "+$1.68B estimated net flow, +2.11%, 1.4x relative volume.",
     "vehicles": [
-     "XLE"
-    ]
-   },
-   {
-    "direction": "in",
-    "theme": "XOM",
-    "evidence": "+$393.17M estimated net flow, +0.89%, 0.8x relative volume.",
-    "vehicles": [
-     "XOM"
+     "PLTR"
     ]
    },
    {
     "direction": "in",
     "theme": "IONQ",
-    "evidence": "+$379.27M estimated net flow, +8.39%, 2.8x relative volume.",
+    "evidence": "+$1.27B estimated net flow, +5.83%, 2.6x relative volume.",
     "vehicles": [
      "IONQ"
     ]
    },
    {
-    "direction": "out",
-    "theme": "MU",
-    "evidence": "-$11.24B estimated net flow, -4.54%, 0.8x relative volume.",
+    "direction": "in",
+    "theme": "TSLA",
+    "evidence": "+$1.23B estimated net flow, +0.86%, 0.7x relative volume.",
     "vehicles": [
-     "MU"
+     "TSLA"
+    ]
+   },
+   {
+    "direction": "out",
+    "theme": "SPY",
+    "evidence": "-$16.12B estimated net flow, -0.90%, 1.1x relative volume.",
+    "vehicles": [
+     "SPY"
     ]
    },
    {
     "direction": "out",
     "theme": "NVDA",
-    "evidence": "-$4.00B estimated net flow, -1.23%, 0.5x relative volume.",
+    "evidence": "-$8.11B estimated net flow, -2.46%, 0.6x relative volume.",
     "vehicles": [
      "NVDA"
     ]
@@ -54,7 +54,7 @@
    {
     "direction": "out",
     "theme": "QQQ",
-    "evidence": "-$3.55B estimated net flow, -0.58%, 0.6x relative volume.",
+    "evidence": "-$4.76B estimated net flow, -0.75%, 0.7x relative volume.",
     "vehicles": [
      "QQQ"
     ]
@@ -62,40 +62,30 @@
   ],
   "who_is_driving": [
    {
-    "name": "MU",
-    "why": "37.7% of today's dollar-weighted movement (down), -4.54% on -$11.24B estimated flow."
-   },
-   {
     "name": "NVDA",
-    "why": "9.4% of today's dollar-weighted movement (down), -1.23% on -$4.00B estimated flow."
+    "why": "17.9% of today's dollar-weighted movement (down), -2.46% on -$8.11B estimated flow."
    },
    {
-    "name": "IONQ",
-    "why": "7.3% of today's dollar-weighted movement (up), +8.39% on +$379.27M estimated flow."
+    "name": "MU",
+    "why": "11.8% of today's dollar-weighted movement (down), -1.98% on -$4.11B estimated flow."
    },
    {
-    "name": "GOOGL",
-    "why": "4.2% of today's dollar-weighted movement (down), -1.59% on -$3.07B estimated flow."
+    "name": "SPY",
+    "why": "11.3% of today's dollar-weighted movement (down), -0.90% on -$16.12B estimated flow."
+   },
+   {
+    "name": "META",
+    "why": "6.5% of today's dollar-weighted movement (down), -2.34% on -$4.47B estimated flow."
    },
    {
     "name": "QQQ",
-    "why": "4.0% of today's dollar-weighted movement (down), -0.58% on -$3.55B estimated flow."
+    "why": "5.1% of today's dollar-weighted movement (down), -0.75% on -$4.76B estimated flow."
    }
   ],
   "key_tech": [
    {
-    "tech": "Consumer",
-    "signal": "+0.12% today, +1.81% over 5 sessions, +$438.70M estimated flow.",
-    "tickers": [
-     "XRT",
-     "AMZN",
-     "WMT",
-     "COST"
-    ]
-   },
-   {
     "tech": "Quantum",
-    "signal": "+3.64% today, -11.18% over 5 sessions, +$396.22M estimated flow.",
+    "signal": "+1.52% today, -2.00% over 5 sessions, +$1.26B estimated flow.",
     "tickers": [
      "QTUM",
      "IONQ",
@@ -103,39 +93,47 @@
     ]
    },
    {
-    "tech": "Biotech",
-    "signal": "-0.03% today, +0.29% over 5 sessions, +$143.92M estimated flow.",
-    "tickers": [
-     "XBI",
-     "LLY"
-    ]
-   },
-   {
-    "tech": "AI power & grid",
-    "signal": "-0.62% today, -1.36% over 5 sessions, +$106.51M estimated flow.",
-    "tickers": [
-     "GRID",
-     "NLR",
-     "URA",
-     "VST"
-    ]
-   },
-   {
     "tech": "Cybersecurity",
-    "signal": "+1.85% today, +3.65% over 5 sessions, +$70.24M estimated flow.",
+    "signal": "+3.70% today, +8.09% over 5 sessions, +$114.13M estimated flow.",
     "tickers": [
      "HACK"
+    ]
+   },
+   {
+    "tech": "Defense",
+    "signal": "-0.28% today, +0.67% over 5 sessions, -$9.19M estimated flow.",
+    "tickers": [
+     "ITA"
+    ]
+   },
+   {
+    "tech": "Robotics & automation",
+    "signal": "-1.50% today, -1.34% over 5 sessions, -$13.57M estimated flow.",
+    "tickers": [
+     "BOTZ"
+    ]
+   },
+   {
+    "tech": "China tech",
+    "signal": "+0.11% today, -1.06% over 5 sessions, -$67.04M estimated flow.",
+    "tickers": [
+     "KWEB",
+     "FXI"
     ]
    }
   ],
   "stocks": [
    {
     "ticker": "IONQ",
-    "note": "+8.39% on 2.8x volume, +$379.27M flow."
+    "note": "+5.83% on 2.6x volume, +$1.27B flow."
    },
    {
-    "ticker": "RGTI",
-    "note": "+3.23% on 1.5x volume, +$21.69M flow."
+    "ticker": "HACK",
+    "note": "+3.70% on 2.1x volume, +$114.13M flow."
+   },
+   {
+    "ticker": "PLTR",
+    "note": "+2.11% on 1.4x volume, +$1.68B flow."
    }
   ],
   "risks": [
@@ -150,14 +148,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2026-12-30T09:01:22+00:00",
+  "started": "2026-12-31T08:59:51+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
-  "session_date": "2026-12-29",
+  "session_date": "2026-12-30",
   "status": "prior session",
   "live": false,
-  "market_now": "2026-12-30 04:01",
+  "market_now": "2026-12-31 03:59",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }
