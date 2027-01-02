@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T09:23:03+00:00",
+ "updated_at": "2027-01-02T08:50:11+00:00",
  "latest": "2026-12-31",
  "sessions": [
   {
    "date": "2026-12-31",
    "headline": "Largest estimated inflow: XOM (Exxon Mobil) at +$2.31B on 2.0x volume, +1.19%.",
    "regime": "risk-off",
-   "regime_score": 39.9,
+   "regime_score": 36.2,
    "spy": -0.008498,
    "pct_up": 23.6
   },

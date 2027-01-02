@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:23:03+00:00",
+ "generated_at": "2027-01-02T08:50:11+00:00",
  "session_date": "2026-12-31",
  "brief": {
   "regime": "risk-off",
@@ -8,7 +8,7 @@
    "Largest estimated inflow: XOM (Exxon Mobil) at +$2.31B on 2.0x volume, +1.19%.",
    "Largest estimated outflow: SPY (S&P 500) at -$15.76B, -0.85%.",
    "Breadth 23.6% advancing across 89 equity instruments; 47.2% above their 20-day average.",
-   "Risk appetite reads risk-off at 39.9/100."
+   "Risk appetite reads risk-off at 36.2/100."
   ],
   "where_money_moved": [
    {
@@ -156,14 +156,14 @@
  },
  "llm": {
   "model": "deepseek/deepseek-v4-flash",
-  "started": "2027-01-01T09:23:04+00:00",
+  "started": "2027-01-02T08:50:11+00:00",
   "error": "OpenRouter auth/credit error 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}"
  },
  "session": {
   "session_date": "2026-12-31",
   "status": "prior session",
   "live": false,
-  "market_now": "2027-01-01 04:23",
+  "market_now": "2027-01-02 03:50",
   "timezone": "America/New_York",
   "region": "NYSEArca"
  }

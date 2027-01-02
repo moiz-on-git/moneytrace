@@ -1,14 +1,14 @@
 # Money Trace - 2026-12-31
 
-**Session:** prior session (America/New_York) | **Generated:** 2027-01-01T09:23:03+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
+**Session:** prior session (America/New_York) | **Generated:** 2027-01-02T08:50:11+00:00 | **Coverage:** 111 instruments | **History:** 13 session(s)
 
 > **Largest estimated inflow: XOM (Exxon Mobil) at +$2.31B on 2.0x volume, +1.19%.**
 
 ```
-Risk appetite [########------------] 40/100  RISK-OFF
+Risk appetite [#######-------------] 36/100  RISK-OFF
 Breadth       23.6% advancing (21 up / 68 down)  |  47.2% above 20d MA  |  median -0.67%
 Tape          SPY -0.85%  QQQ -1.06%  IWM -0.96%  RSP -0.96%
-Crypto        BTC +0.18%  |  VIX 17.69
+Crypto        BTC -1.19%  |  VIX 17.69
 ```
 
 **The short version**
@@ -16,7 +16,7 @@ Crypto        BTC +0.18%  |  VIX 17.69
 - Largest estimated inflow: XOM (Exxon Mobil) at +$2.31B on 2.0x volume, +1.19%.
 - Largest estimated outflow: SPY (S&P 500) at -$15.76B, -0.85%.
 - Breadth 23.6% advancing across 89 equity instruments; 47.2% above their 20-day average.
-- Risk appetite reads risk-off at 39.9/100.
+- Risk appetite reads risk-off at 36.2/100.
 
 ## 1. Where the money moved
 
@@ -65,25 +65,25 @@ Crypto        BTC +0.18%  |  VIX 17.69
 
 **Money that keeps moving the same way**
 
-| Ticker  | Name         | Streak | Cumulative flow | 5D move |
-| ------- | ------------ | ------ | --------------: | ------: |
-| SPY     | S&P 500      | 4d out |        -$35.26B |  -1.50% |
-| MU      | Micron       | 8d out |        -$30.33B | -11.79% |
-| BTC-USD | Bitcoin      | 3d in  |        +$16.77B |  +0.36% |
-| NVDA    | NVIDIA       | 3d out |        -$15.79B |  -4.23% |
-| QQQ     | Nasdaq 100   | 4d out |        -$15.36B |  -2.18% |
-| ETH-USD | Ethereum     | 3d in  |         +$8.03B |  +1.63% |
-| AAPL    | Apple        | 4d out |         -$7.78B |  -1.49% |
-| IWM     | Russell 2000 | 4d out |         -$7.58B |  -2.56% |
+| Ticker | Name            | Streak | Cumulative flow | 5D move |
+| ------ | --------------- | ------ | --------------: | ------: |
+| SPY    | S&P 500         | 4d out |        -$35.26B |  -1.50% |
+| MU     | Micron          | 8d out |        -$30.33B | -11.79% |
+| NVDA   | NVIDIA          | 3d out |        -$15.79B |  -4.23% |
+| QQQ    | Nasdaq 100      | 4d out |        -$15.36B |  -2.18% |
+| AAPL   | Apple           | 4d out |         -$7.78B |  -1.49% |
+| IWM    | Russell 2000    | 4d out |         -$7.58B |  -2.56% |
+| META   | Meta Platforms  | 4d out |         -$6.65B |  -3.71% |
+| TLT    | 20Y+ Treasuries | 3d out |         -$5.41B |  -2.63% |
 
 **Flow reversals vs the prior session**
 
+- **ETH-USD** (Ethereum) flipped to net out: +$3.50B -> -$3.25B, -1.93% today.
 - **XOM** (Exxon Mobil) flipped to net in: -$347.4M -> +$2.31B, +1.19% today.
 - **CVX** (Chevron) flipped to net in: -$381.6M -> +$1.85B, +1.29% today.
 - **MSFT** (Microsoft) flipped to net out: +$96.7M -> -$1.72B, -1.05% today.
 - **IONQ** (IonQ) flipped to net out: +$1.27B -> -$1.49B, -4.22% today.
 - **IEF** (7-10Y Treasuries) flipped to net out: +$22.7M -> -$1.07B, -1.02% today.
-- **SHY** (1-3Y Treasuries) flipped to net out: +$73.6M -> -$718.8M, -0.28% today.
 
 ## 2. Rotation map
 
@@ -173,9 +173,9 @@ Share of the session's dollar-weighted movement: each name's slice of traded dol
 
 | Crypto   |   Level |     1D |     1W |     1M | Flow (est) |
 | -------- | ------: | -----: | -----: | -----: | ---------: |
-| Bitcoin  | $49,413 | +0.18% | +0.36% | +3.80% |   +$772.4M |
-| Ethereum |  $1,603 | +0.36% | +1.63% | +9.99% |   +$516.7M |
-| Solana   |     $60 | +0.80% | +0.83% | +5.52% |   +$400.9M |
+| Bitcoin  | $46,783 | -1.19% | -4.46% | -1.69% |    -$3.86B |
+| Ethereum |  $1,519 | -1.93% | -3.43% | +3.36% |    -$3.25B |
+| Solana   |     $57 | -2.12% | -4.47% | -0.25% |   -$781.3M |
 
 ## 6. Unusual activity
 
